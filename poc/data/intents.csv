@@ -1,0 +1,1501 @@
+text,intent,register,template
+"kartu kredit saya hilang, bagaimana cara memblokirnya?",kartu_hilang,formal,F0
+"kak, Saya kehilangan kartu debit, mohon bantuan untuk pemblokiran. mohon dibantu",kartu_hilang,formal,F1
+"selamat siang, kartu ATM saya hilang, bagaimana cara memblokirnya?",kartu_hilang,formal,F0
+"Saya kehilangan kartu kredit, mohon bantuan untuk pemblokiran. mohon dibantu",kartu_hilang,formal,F1
+"kak, Saya kehilangan kartu kredit, mohon bantuan untuk pemblokiran. tolong ya",kartu_hilang,formal,F1
+"permisi, Saya kehilangan kartu kredit, mohon bantuan untuk pemblokiran. ya",kartu_hilang,formal,F1
+"kak, Saya kehilangan kartu ATM, mohon bantuan untuk pemblokiran.",kartu_hilang,formal,F1
+"min, Saya kehilangan kartu ATM, mohon bantuan untuk pemblokiran. tolong ya",kartu_hilang,formal,F1
+"halo, kartu ATM saya hilang, bagaimana cara memblokirnya? ya",kartu_hilang,formal,F0
+"kak, kartu ATM saya hilang, bagaimana cara memblokirnya? tolong ya",kartu_hilang,formal,F0
+"selamat siang, kartu ATM saya hilang, bagaimana cara memblokirnya? ya",kartu_hilang,formal,F0
+"selamat siang, Bagaimana prosedur blokir kartu debit yang dicuri?",kartu_hilang,formal,F2
+"min, Saya kehilangan kartu ATM, mohon bantuan untuk pemblokiran. ya",kartu_hilang,formal,F1
+"permisi, kartu ATM saya hilang, bagaimana cara memblokirnya? ya",kartu_hilang,formal,F0
+Bagaimana prosedur blokir kartu ATM yang dicuri??,kartu_hilang,formal,F2
+"kak, Bagaimana prosedur blokir kartu kredit yang dicuri? mohon dibantu",kartu_hilang,formal,F2
+"selamat siang, Saya kehilangan kartu kredit, mohon bantuan untuk pemblokiran. tolong ya",kartu_hilang,formal,F1
+"halo, Apa yang harus saya lakukan jika kartu kredit hilang?",kartu_hilang,formal,F3
+"min, Bagaimana prosedur blokir kartu debit yang dicuri? ya",kartu_hilang,formal,F2
+"permisi, Bagaimana prosedur blokir kartu ATM yang dicuri? mohon dibantu",kartu_hilang,formal,F2
+Bagaimana prosedur blokir kartu kredit yang dicuri??,kartu_hilang,formal,F2
+Apa yang harus saya lakukan jika kartu ATM hilang??,kartu_hilang,formal,F3
+"kak, Bagaimana prosedur blokir kartu kredit yang dicuri? tolong ya",kartu_hilang,formal,F2
+Bagaimana prosedur blokir kartu debit yang dicuri?,kartu_hilang,formal,F2
+"min, kartu debit saya hilang, bagaimana cara memblokirnya?",kartu_hilang,formal,F0
+"selamat siang, Apa yang harus saya lakukan jika kartu debit hilang? mohon dibantu",kartu_hilang,formal,F3
+"selamat siang, Apa yang harus saya lakukan jika kartu ATM hilang??",kartu_hilang,formal,F3
+"kak, kartu kredit saya hilang, bagaimana cara memblokirnya? terima kasih",kartu_hilang,formal,F0
+"halo, kartu ATM saya hilang, bagaimana cara memblokirnya?",kartu_hilang,formal,F0
+"selamat siang, Bagaimana prosedur blokir kartu debit yang dicuri? ya",kartu_hilang,formal,F2
+"min, Bagaimana prosedur blokir kartu kredit yang dicuri?",kartu_hilang,formal,F2
+"halo, Saya kehilangan kartu debit, mohon bantuan untuk pemblokiran.",kartu_hilang,formal,F1
+"permisi, Bagaimana prosedur blokir kartu debit yang dicuri? ya",kartu_hilang,formal,F2
+Bagaimana prosedur blokir kartu debit yang dicuri?,kartu_hilang,formal,F2
+"kak, kartu ATM saya hilang, bagaimana cara memblokirnya? ya",kartu_hilang,formal,F0
+"Saya kehilangan kartu kredit, mohon bantuan untuk pemblokiran.",kartu_hilang,formal,F1
+"selamat siang, Bagaimana prosedur blokir kartu kredit yang dicuri? mohon dibantu",kartu_hilang,formal,F2
+"kak, Saya kehilangan kartu ATM, mohon bantuan untuk pemblokiran.?",kartu_hilang,formal,F1
+"permisi, Bagaimana prosedur blokir kartu kredit yang dicuri?",kartu_hilang,formal,F2
+"Saya kehilangan kartu ATM, mohon bantuan untuk pemblokiran. mohon dibantu",kartu_hilang,formal,F1
+"selamat siang, min kartu debit aku ilang, blokir dong?",kartu_hilang,informal,I1
+kartu kartu debit gue ilang nih gmn blokirnya,kartu_hilang,informal,I0
+"halo, min kartu kredit aku ilang, blokir dong mohon dibantu",kartu_hilang,informal,I1
+"kak, min kartu kredit aku ilang, blokir dong",kartu_hilang,informal,I1
+"min, kartu ATM ilang td di jalan, hrs ngapain",kartu_hilang,informal,I3
+"halo, kartu ATM ilang td di jalan, hrs ngapain ya",kartu_hilang,informal,I3
+"kak, kartu kartu kredit gue ilang nih gmn blokirnya",kartu_hilang,informal,I0
+"kak, kartu ATM ilang td di jalan, hrs ngapain",kartu_hilang,informal,I3
+"selamat siang, min kartu ATM aku ilang, blokir dong",kartu_hilang,informal,I1
+"permisi, duh kartu debit kecopetan, cara blokir gimana ya ya",kartu_hilang,informal,I2
+kartu kartu kredit gue ilang nih gmn blokirnya,kartu_hilang,informal,I0
+"min kartu ATM aku ilang, blokir dong",kartu_hilang,informal,I1
+"kartu debit ilang td di jalan, hrs ngapain tolong ya",kartu_hilang,informal,I3
+"min, duh kartu ATM kecopetan, cara blokir gimana ya?",kartu_hilang,informal,I2
+"kartu debit ilang td di jalan, hrs ngapain",kartu_hilang,informal,I3
+"kak, kartu kartu ATM gue ilang nih gmn blokirnya mohon dibantu",kartu_hilang,informal,I0
+"selamat siang, kartu kredit ilang td di jalan, hrs ngapain mohon dibantu",kartu_hilang,informal,I3
+"min, kartu kartu debit gue ilang nih gmn blokirnya",kartu_hilang,informal,I0
+"permisi, min kartu debit aku ilang, blokir dong mohon dibantu",kartu_hilang,informal,I1
+"selamat siang, kartu kartu debit gue ilang nih gmn blokirnya mohon dibantu",kartu_hilang,informal,I0
+"halo, duh kartu debit kecopetan, cara blokir gimana ya terima kasih",kartu_hilang,informal,I2
+"halo, min kartu ATM aku ilang, blokir dong?",kartu_hilang,informal,I1
+"permisi, duh kartu ATM kecopetan, cara blokir gimana ya tolong ya",kartu_hilang,informal,I2
+kartu kartu kredit gue ilang nih gmn blokirnya terima kasih,kartu_hilang,informal,I0
+"halo, min kartu debit aku ilang, blokir dong terima kasih",kartu_hilang,informal,I1
+"permisi, min kartu kredit aku ilang, blokir dong mohon dibantu",kartu_hilang,informal,I1
+"kak, kartu kartu kredit gue ilang nih gmn blokirnya",kartu_hilang,informal,I0
+"halo, min kartu debit aku ilang, blokir dong mohon dibantu",kartu_hilang,informal,I1
+"halo, min kartu ATM aku ilang, blokir dong?",kartu_hilang,informal,I1
+"duh kartu kredit kecopetan, cara blokir gimana ya mohon dibantu",kartu_hilang,informal,I2
+"halo, kartu debit ilang td di jalan, hrs ngapain tolong ya",kartu_hilang,informal,I3
+"duh kartu debit kecopetan, cara blokir gimana ya?",kartu_hilang,informal,I2
+"duh kartu kredit kecopetan, cara blokir gimana ya?",kartu_hilang,informal,I2
+"selamat siang, kartu debit ilang td di jalan, hrs ngapain?",kartu_hilang,informal,I3
+"selamat siang, min kartu debit aku ilang, blokir dong mohon dibantu",kartu_hilang,informal,I1
+"permisi, min kartu debit aku ilang, blokir dong terima kasih",kartu_hilang,informal,I1
+"halo, kartu kartu debit gue ilang nih gmn blokirnya?",kartu_hilang,informal,I0
+"halo, kartu kartu kredit gue ilang nih gmn blokirnya?",kartu_hilang,informal,I0
+"min kartu debit aku ilang, blokir dong",kartu_hilang,informal,I1
+"kak, min kartu ATM aku ilang, blokir dong ya",kartu_hilang,informal,I1
+Apa yang harus syaa lakukan jika kartu ATM hilang?,kartu_hilang,typo,F3
+"duh kartu ATM kecopetan, cara blokir gimana ya",kartu_hilang,typo,I2
+kart kartu debit gue ilang nih gmn blokirnya,kartu_hilang,typo,I0
+kart kartu debit gue ilagn nih gmn blokirnya,kartu_hilang,typo,I0
+"min kartu kredit aku ilang, blokir dogn",kartu_hilang,typo,I1
+"duh kartu kredit kecoetan, caar blokir gimana ya",kartu_hilang,typo,I2
+Apa yag hrus saya lkaukan ijka kartu kredit hilang?,kartu_hilang,typo,F3
+"Saya kehilangan kartu ATM, omhon bantuan untuk pemblokiran.",kartu_hilang,typo,F1
+"duh krtu debit keocpetan, cara blokir gimana ya",kartu_hilang,typo,I2
+"kartu kredit ilang td di jalan, hrs ngapain",kartu_hilang,typo,I3
+karut katu krdeit gue ilang nih gmn blokirnya,kartu_hilang,typo,I0
+Apa yang hars saya lakukan jika kart debit hiang?,kartu_hilang,typo,F3
+kartu kartu ATM gue ilagn nih gmn blokirnya,kartu_hilang,typo,I0
+"duh kartu kredit kecopetan, cara blokir gimna ya",kartu_hilang,typo,I2
+"kartu deibt ilang td di jalan, hrs ngapain",kartu_hilang,typo,I3
+"katu edbit ilang td di jalan, hrs napain",kartu_hilang,typo,I3
+Apa yang harus saya lakukan jika kartu debit hilang?,kartu_hilang,typo,F3
+Bagamana prosedur blokir kartu ATM yagn dicuri?,kartu_hilang,typo,F2
+Apa yang ahrus saya lakukan jika kartu debit hilang?,kartu_hilang,typo,F3
+"kartu debit ilang td di jalan, hrs ngapain",kartu_hilang,typo,I3
+"permisi, Berapa potongan bulanan untuk rekening deposito ND? terima kasih",biaya_admin,formal,F3
+"min, Apakah tabungan ND Simpel dikenakan biaya administrasi setiap bulan? tolong ya",biaya_admin,formal,F2
+"min, Mohon informasi biaya admin untuk deposito ND.?",biaya_admin,formal,F1
+"halo, Berapa potongan bulanan untuk rekening tabungan ND Plus?",biaya_admin,formal,F3
+Berapa potongan bulanan untuk rekening tabungan ND Plus? terima kasih,biaya_admin,formal,F3
+"selamat siang, Apakah deposito ND dikenakan biaya administrasi setiap bulan?",biaya_admin,formal,F2
+"kak, Mohon informasi biaya admin untuk tabungan ND Plus. ya",biaya_admin,formal,F1
+"kak, Mohon informasi biaya admin untuk deposito ND. tolong ya",biaya_admin,formal,F1
+"min, Berapa potongan bulanan untuk rekening tabungan ND Simpel?",biaya_admin,formal,F3
+"kak, Berapa potongan bulanan untuk rekening tabungan ND Plus? mohon dibantu",biaya_admin,formal,F3
+"permisi, Apakah deposito ND dikenakan biaya administrasi setiap bulan? tolong ya",biaya_admin,formal,F2
+"halo, Apakah tabungan ND Plus dikenakan biaya administrasi setiap bulan? terima kasih",biaya_admin,formal,F2
+Apakah deposito ND dikenakan biaya administrasi setiap bulan? terima kasih,biaya_admin,formal,F2
+"kak, Berapa biaya administrasi bulanan deposito ND?",biaya_admin,formal,F0
+"kak, Mohon informasi biaya admin untuk tabungan ND Plus. mohon dibantu",biaya_admin,formal,F1
+Apakah tabungan ND Plus dikenakan biaya administrasi setiap bulan? terima kasih,biaya_admin,formal,F2
+"halo, Mohon informasi biaya admin untuk deposito ND.",biaya_admin,formal,F1
+Apakah deposito ND dikenakan biaya administrasi setiap bulan??,biaya_admin,formal,F2
+"kak, Mohon informasi biaya admin untuk tabungan ND Simpel. mohon dibantu",biaya_admin,formal,F1
+"permisi, Apakah tabungan ND Plus dikenakan biaya administrasi setiap bulan?",biaya_admin,formal,F2
+"halo, Berapa biaya administrasi bulanan tabungan ND Simpel? tolong ya",biaya_admin,formal,F0
+Berapa potongan bulanan untuk rekening deposito ND?,biaya_admin,formal,F3
+Mohon informasi biaya admin untuk tabungan ND Plus.,biaya_admin,formal,F1
+"selamat siang, Berapa biaya administrasi bulanan deposito ND? ya",biaya_admin,formal,F0
+"min, Mohon informasi biaya admin untuk tabungan ND Plus. tolong ya",biaya_admin,formal,F1
+"min, Apakah tabungan ND Plus dikenakan biaya administrasi setiap bulan? mohon dibantu",biaya_admin,formal,F2
+"selamat siang, Berapa biaya administrasi bulanan tabungan ND Simpel??",biaya_admin,formal,F0
+"halo, Mohon informasi biaya admin untuk tabungan ND Simpel.",biaya_admin,formal,F1
+"selamat siang, Mohon informasi biaya admin untuk tabungan ND Simpel. tolong ya",biaya_admin,formal,F1
+"kak, Berapa potongan bulanan untuk rekening tabungan ND Plus?",biaya_admin,formal,F3
+"halo, Mohon informasi biaya admin untuk tabungan ND Plus. ya",biaya_admin,formal,F1
+Berapa potongan bulanan untuk rekening tabungan ND Simpel? ya,biaya_admin,formal,F3
+"permisi, Mohon informasi biaya admin untuk deposito ND.?",biaya_admin,formal,F1
+"halo, Mohon informasi biaya admin untuk tabungan ND Simpel.",biaya_admin,formal,F1
+"selamat siang, Apakah deposito ND dikenakan biaya administrasi setiap bulan? tolong ya",biaya_admin,formal,F2
+"permisi, Berapa biaya administrasi bulanan tabungan ND Plus? tolong ya",biaya_admin,formal,F0
+"selamat siang, Apakah tabungan ND Plus dikenakan biaya administrasi setiap bulan?",biaya_admin,formal,F2
+"permisi, Berapa biaya administrasi bulanan tabungan ND Plus? terima kasih",biaya_admin,formal,F0
+Berapa biaya administrasi bulanan deposito ND? mohon dibantu,biaya_admin,formal,F0
+"min, Berapa biaya administrasi bulanan tabungan ND Plus?",biaya_admin,formal,F0
+"permisi, potongan bulanan deposito ND berapaan kak terima kasih",biaya_admin,informal,I1
+"selamat siang, potongan bulanan deposito ND berapaan kak",biaya_admin,informal,I1
+"halo, tabungan ND Plus ada biaya admin ga?",biaya_admin,informal,I3
+"min, admin tabungan ND Plus sebulan brp sih?",biaya_admin,informal,I0
+"halo, tabungan ND Plus ada biaya admin ga",biaya_admin,informal,I3
+tabungan ND Plus ada biaya admin ga,biaya_admin,informal,I3
+"min, tabungan ND Simpel ada biaya admin ga ya",biaya_admin,informal,I3
+"permisi, tabungan ND Simpel ada biaya admin ga terima kasih",biaya_admin,informal,I3
+"kak, tabungan ND Simpel ada biaya admin ga terima kasih",biaya_admin,informal,I3
+"halo, potongan bulanan deposito ND berapaan kak",biaya_admin,informal,I1
+"kak, admin tabungan ND Simpel sebulan brp sih",biaya_admin,informal,I0
+"selamat siang, kok saldo deposito ND kepotong tiap bulan, itu biaya apa",biaya_admin,informal,I2
+"min, potongan bulanan tabungan ND Plus berapaan kak?",biaya_admin,informal,I1
+"permisi, potongan bulanan tabungan ND Plus berapaan kak?",biaya_admin,informal,I1
+"permisi, kok saldo tabungan ND Plus kepotong tiap bulan, itu biaya apa tolong ya",biaya_admin,informal,I2
+"permisi, potongan bulanan deposito ND berapaan kak?",biaya_admin,informal,I1
+"min, potongan bulanan tabungan ND Plus berapaan kak terima kasih",biaya_admin,informal,I1
+"min, kok saldo tabungan ND Plus kepotong tiap bulan, itu biaya apa terima kasih",biaya_admin,informal,I2
+"min, tabungan ND Plus ada biaya admin ga tolong ya",biaya_admin,informal,I3
+"halo, kok saldo deposito ND kepotong tiap bulan, itu biaya apa tolong ya",biaya_admin,informal,I2
+"min, kok saldo deposito ND kepotong tiap bulan, itu biaya apa mohon dibantu",biaya_admin,informal,I2
+tabungan ND Simpel ada biaya admin ga?,biaya_admin,informal,I3
+"kak, tabungan ND Plus ada biaya admin ga ya",biaya_admin,informal,I3
+"permisi, potongan bulanan tabungan ND Simpel berapaan kak mohon dibantu",biaya_admin,informal,I1
+"min, kok saldo tabungan ND Plus kepotong tiap bulan, itu biaya apa mohon dibantu",biaya_admin,informal,I2
+tabungan ND Simpel ada biaya admin ga ya,biaya_admin,informal,I3
+potongan bulanan tabungan ND Plus berapaan kak mohon dibantu,biaya_admin,informal,I1
+"kak, tabungan ND Plus ada biaya admin ga ya",biaya_admin,informal,I3
+"halo, deposito ND ada biaya admin ga ya",biaya_admin,informal,I3
+"selamat siang, admin tabungan ND Simpel sebulan brp sih?",biaya_admin,informal,I0
+"kok saldo tabungan ND Simpel kepotong tiap bulan, itu biaya apa",biaya_admin,informal,I2
+"permisi, admin deposito ND sebulan brp sih",biaya_admin,informal,I0
+"halo, admin tabungan ND Plus sebulan brp sih terima kasih",biaya_admin,informal,I0
+deposito ND ada biaya admin ga mohon dibantu,biaya_admin,informal,I3
+potongan bulanan tabungan ND Simpel berapaan kak ya,biaya_admin,informal,I1
+"selamat siang, tabungan ND Simpel ada biaya admin ga mohon dibantu",biaya_admin,informal,I3
+potongan bulanan deposito ND berapaan kak tolong ya,biaya_admin,informal,I1
+"kak, kok saldo tabungan ND Plus kepotong tiap bulan, itu biaya apa?",biaya_admin,informal,I2
+potongan bulanan tabungan ND Plus berapaan kak terima kasih,biaya_admin,informal,I1
+"kak, tabungan ND Plus ada biaya admin ga",biaya_admin,informal,I3
+"kok saldo tabungan ND Simpe kepotong iap bulan, itu biaya apa",biaya_admin,typo,I2
+Berapa potongan bulanan untuk rekening tabungan ND Plus?,biaya_admin,typo,F3
+Berapa biaya admiistrasi bulanan tabungan ND Plus?,biaya_admin,typo,F0
+potongan bulanan deposito ND berapaan kak,biaya_admin,typo,I1
+ptoongan bulanan tabungan ND Plus berapaan kak,biaya_admin,typo,I1
+"kok saldo tabungan ND Plus kepotong tiap bulan, itu biaya apa",biaya_admin,typo,I2
+potonga bulanan tabungan ND iSmpel berapaan kak,biaya_admin,typo,I1
+Mohon informasi biaya admin untuk deposito ND.,biaya_admin,typo,F1
+kok saldo tabungan ND Simepl kepotong tiap bulan itu biaya apa,biaya_admin,typo,I2
+Berapa biaya administrasi blanan tabungan ND Pls?,biaya_admin,typo,F0
+Beraa ptoongan bulanan utnuk rekening deposito ND?,biaya_admin,typo,F3
+Apakah eposito ND dikenakan biaya administrasi seiap bulan,biaya_admin,typo,F2
+"kok saldo tabungan ND Simpel kepootng tip bulan, itu biaa apa",biaya_admin,typo,I2
+"kok saldo tabungan ND Smipel kepotong tiap bulan, itu biaya apa",biaya_admin,typo,I2
+dposito ND ada biaya admin ga,biaya_admin,typo,I3
+tabungan ND Plus ada biaya admin ga,biaya_admin,typo,I3
+tbungan ND Simpel ada biay admin ga,biaya_admin,typo,I3
+"kok saldo deposito ND kepotong tiap bulna, itu biay apa",biaya_admin,typo,I2
+admin tabungan ND Simpel sebulan brp sih,biaya_admin,typo,I0
+admin tabungan ND Smpel sebulan brp sih,biaya_admin,typo,I0
+Bagaimana cara membuka rekening deposito ND secara online? tolong ya,buka_rekening,formal,F0
+"permisi, Apakah bisa membuka rekening tabungan ND Simpel tanpa ke cabang? terima kasih",buka_rekening,formal,F3
+"min, Saya ingin membuka deposito ND, dokumen apa yang diperlukan?",buka_rekening,formal,F2
+Apa saja syarat pembukaan rekening tabungan ND Simpel?,buka_rekening,formal,F1
+"permisi, Saya ingin membuka tabungan ND Plus, dokumen apa yang diperlukan? mohon dibantu",buka_rekening,formal,F2
+"permisi, Apakah bisa membuka rekening tabungan ND Simpel tanpa ke cabang?",buka_rekening,formal,F3
+"permisi, Saya ingin membuka tabungan ND Plus, dokumen apa yang diperlukan??",buka_rekening,formal,F2
+"selamat siang, Apakah bisa membuka rekening tabungan ND Plus tanpa ke cabang?",buka_rekening,formal,F3
+"selamat siang, Apakah bisa membuka rekening tabungan ND Simpel tanpa ke cabang? terima kasih",buka_rekening,formal,F3
+"min, Apa saja syarat pembukaan rekening tabungan ND Plus? terima kasih",buka_rekening,formal,F1
+Bagaimana cara membuka rekening deposito ND secara online?,buka_rekening,formal,F0
+"permisi, Apa saja syarat pembukaan rekening deposito ND? mohon dibantu",buka_rekening,formal,F1
+"Saya ingin membuka deposito ND, dokumen apa yang diperlukan? tolong ya",buka_rekening,formal,F2
+"permisi, Bagaimana cara membuka rekening tabungan ND Plus secara online? tolong ya",buka_rekening,formal,F0
+"kak, Apakah bisa membuka rekening tabungan ND Plus tanpa ke cabang?",buka_rekening,formal,F3
+Apakah bisa membuka rekening tabungan ND Simpel tanpa ke cabang? tolong ya,buka_rekening,formal,F3
+"Saya ingin membuka tabungan ND Simpel, dokumen apa yang diperlukan? tolong ya",buka_rekening,formal,F2
+"selamat siang, Apakah bisa membuka rekening tabungan ND Plus tanpa ke cabang??",buka_rekening,formal,F3
+"Saya ingin membuka tabungan ND Simpel, dokumen apa yang diperlukan? mohon dibantu",buka_rekening,formal,F2
+"selamat siang, Bagaimana cara membuka rekening tabungan ND Simpel secara online? terima kasih",buka_rekening,formal,F0
+Apa saja syarat pembukaan rekening tabungan ND Simpel?,buka_rekening,formal,F1
+"selamat siang, Apa saja syarat pembukaan rekening deposito ND?",buka_rekening,formal,F1
+"permisi, Apakah bisa membuka rekening deposito ND tanpa ke cabang??",buka_rekening,formal,F3
+"min, Saya ingin membuka tabungan ND Plus, dokumen apa yang diperlukan? tolong ya",buka_rekening,formal,F2
+"permisi, Bagaimana cara membuka rekening deposito ND secara online? ya",buka_rekening,formal,F0
+"selamat siang, Saya ingin membuka tabungan ND Plus, dokumen apa yang diperlukan?",buka_rekening,formal,F2
+"permisi, Saya ingin membuka tabungan ND Simpel, dokumen apa yang diperlukan? terima kasih",buka_rekening,formal,F2
+"Saya ingin membuka tabungan ND Simpel, dokumen apa yang diperlukan? mohon dibantu",buka_rekening,formal,F2
+"permisi, Apakah bisa membuka rekening deposito ND tanpa ke cabang?",buka_rekening,formal,F3
+"min, Apakah bisa membuka rekening deposito ND tanpa ke cabang? terima kasih",buka_rekening,formal,F3
+"selamat siang, Apakah bisa membuka rekening tabungan ND Simpel tanpa ke cabang?",buka_rekening,formal,F3
+"kak, Saya ingin membuka deposito ND, dokumen apa yang diperlukan?",buka_rekening,formal,F2
+Bagaimana cara membuka rekening tabungan ND Plus secara online? mohon dibantu,buka_rekening,formal,F0
+"halo, Apa saja syarat pembukaan rekening tabungan ND Plus? tolong ya",buka_rekening,formal,F1
+"kak, Saya ingin membuka tabungan ND Simpel, dokumen apa yang diperlukan??",buka_rekening,formal,F2
+"Saya ingin membuka tabungan ND Simpel, dokumen apa yang diperlukan??",buka_rekening,formal,F2
+"halo, Apakah bisa membuka rekening deposito ND tanpa ke cabang? mohon dibantu",buka_rekening,formal,F3
+"halo, Apa saja syarat pembukaan rekening deposito ND?",buka_rekening,formal,F1
+"halo, Saya ingin membuka deposito ND, dokumen apa yang diperlukan? tolong ya",buka_rekening,formal,F2
+"selamat siang, Apa saja syarat pembukaan rekening tabungan ND Simpel? mohon dibantu",buka_rekening,formal,F1
+"kak, daftar tabungan ND Simpel lewat hp bisa??",buka_rekening,informal,I3
+"kak, mau buka tabungan ND Plus caranya gmn terima kasih",buka_rekening,informal,I0
+"halo, mau buka tabungan ND Simpel caranya gmn terima kasih",buka_rekening,informal,I0
+daftar tabungan ND Simpel lewat hp bisa?,buka_rekening,informal,I3
+"min, syarat buka deposito ND apa aja kak ya",buka_rekening,informal,I2
+"kak, mau buka deposito ND caranya gmn mohon dibantu",buka_rekening,informal,I0
+daftar tabungan ND Simpel lewat hp bisa? ya,buka_rekening,informal,I3
+"kak, bikin rekening tabungan ND Simpel online bisa ga terima kasih",buka_rekening,informal,I1
+"permisi, bikin rekening tabungan ND Plus online bisa ga ya",buka_rekening,informal,I1
+daftar tabungan ND Simpel lewat hp bisa? ya,buka_rekening,informal,I3
+"min, daftar tabungan ND Plus lewat hp bisa? mohon dibantu",buka_rekening,informal,I3
+"permisi, daftar tabungan ND Plus lewat hp bisa? mohon dibantu",buka_rekening,informal,I3
+daftar deposito ND lewat hp bisa? ya,buka_rekening,informal,I3
+syarat buka tabungan ND Plus apa aja kak mohon dibantu,buka_rekening,informal,I2
+"kak, mau buka tabungan ND Simpel caranya gmn",buka_rekening,informal,I0
+"halo, bikin rekening deposito ND online bisa ga ya",buka_rekening,informal,I1
+daftar tabungan ND Plus lewat hp bisa?,buka_rekening,informal,I3
+daftar deposito ND lewat hp bisa?,buka_rekening,informal,I3
+daftar tabungan ND Simpel lewat hp bisa? terima kasih,buka_rekening,informal,I3
+"min, mau buka deposito ND caranya gmn ya",buka_rekening,informal,I0
+bikin rekening tabungan ND Plus online bisa ga?,buka_rekening,informal,I1
+"min, bikin rekening tabungan ND Plus online bisa ga mohon dibantu",buka_rekening,informal,I1
+mau buka tabungan ND Plus caranya gmn ya,buka_rekening,informal,I0
+"selamat siang, bikin rekening deposito ND online bisa ga tolong ya",buka_rekening,informal,I1
+"min, mau buka tabungan ND Simpel caranya gmn",buka_rekening,informal,I0
+mau buka deposito ND caranya gmn tolong ya,buka_rekening,informal,I0
+mau buka deposito ND caranya gmn,buka_rekening,informal,I0
+"kak, bikin rekening tabungan ND Plus online bisa ga",buka_rekening,informal,I1
+syarat buka tabungan ND Plus apa aja kak?,buka_rekening,informal,I2
+"selamat siang, mau buka tabungan ND Simpel caranya gmn mohon dibantu",buka_rekening,informal,I0
+"permisi, mau buka tabungan ND Simpel caranya gmn tolong ya",buka_rekening,informal,I0
+"halo, syarat buka tabungan ND Simpel apa aja kak ya",buka_rekening,informal,I2
+"halo, mau buka deposito ND caranya gmn?",buka_rekening,informal,I0
+"min, mau buka deposito ND caranya gmn",buka_rekening,informal,I0
+"halo, mau buka tabungan ND Plus caranya gmn",buka_rekening,informal,I0
+"kak, daftar deposito ND lewat hp bisa? ya",buka_rekening,informal,I3
+bikin rekening tabungan ND Plus online bisa ga terima kasih,buka_rekening,informal,I1
+bikin rekening tabungan ND Simpel online bisa ga terima kasih,buka_rekening,informal,I1
+"min, daftar tabungan ND Plus lewat hp bisa?",buka_rekening,informal,I3
+"halo, bikin rekening tabungan ND Simpel online bisa ga terima kasih",buka_rekening,informal,I1
+mau buka tabungan ND Plus caranya gmn,buka_rekening,typo,I0
+mau buka deposito ND caranya gmn,buka_rekening,typo,I0
+mau bkua tabungan ND Plus caranya gmn,buka_rekening,typo,I0
+mau buka tabungan ND iSmpel carayna gmn,buka_rekening,typo,I0
+datfar tabungan ND Smpel lewat hp bisa?,buka_rekening,typo,I3
+Apa saja syarat pembukaan reening tabungan ND Simpel?,buka_rekening,typo,F1
+mau buka deposito ND craanya gmn,buka_rekening,typo,I0
+daftar deposito ND lewat hp bisa?,buka_rekening,typo,I3
+mau buka taubngan ND Smipel caranya gmn,buka_rekening,typo,I0
+daftar tabungan ND lPus lewt hp bisa?,buka_rekening,typo,I3
+syraat buka deposito ND apa aja kak,buka_rekening,typo,I2
+"Saya ngin membuka tabungan ND Plus, dokuemn apa yang diperlukan?",buka_rekening,typo,F2
+mau bka deposito ND carayna gmn,buka_rekening,typo,I0
+biki rekening tabugnan ND Simpel online bisa ga,buka_rekening,typo,I1
+mau buka tabungan ND Simpel caranya gmn,buka_rekening,typo,I0
+"Saya ingin membuka deopsito ND, dkumen apa yang diperlukan?",buka_rekening,typo,F2
+Apa saja syarat pembukaan rekening tabungan ND Puls?,buka_rekening,typo,F1
+daftar tabungan ND Plus lewat hp bisa?,buka_rekening,typo,I3
+Bagaimana cara membuka rekening tbungan ND Plus secara online?,buka_rekening,typo,F0
+bikin rekeinng tabungan ND Plus online bisa ga,buka_rekening,typo,I1
+"Saya lupa PIN aplikasi ND Mobile, bagaimana cara meresetnya? ya",lupa_pin,formal,F0
+"selamat siang, PIN mobile banking saya terblokir karena salah memasukkan, apa solusinya? mohon dibantu",lupa_pin,formal,F2
+"selamat siang, Mohon bantuan reset PIN untuk mobile banking.",lupa_pin,formal,F3
+"min, PIN aplikasi ND Mobile saya terblokir karena salah memasukkan, apa solusinya?",lupa_pin,formal,F2
+"halo, Bagaimana mengganti PIN mobile banking yang terlupa? tolong ya",lupa_pin,formal,F1
+"selamat siang, PIN internet banking saya terblokir karena salah memasukkan, apa solusinya? mohon dibantu",lupa_pin,formal,F2
+"kak, Mohon bantuan reset PIN untuk aplikasi ND Mobile. ya",lupa_pin,formal,F3
+"halo, Saya lupa PIN mobile banking, bagaimana cara meresetnya? tolong ya",lupa_pin,formal,F0
+"min, PIN internet banking saya terblokir karena salah memasukkan, apa solusinya?",lupa_pin,formal,F2
+"halo, Mohon bantuan reset PIN untuk internet banking.",lupa_pin,formal,F3
+"selamat siang, Saya lupa PIN internet banking, bagaimana cara meresetnya??",lupa_pin,formal,F0
+Mohon bantuan reset PIN untuk mobile banking. mohon dibantu,lupa_pin,formal,F3
+"Saya lupa PIN aplikasi ND Mobile, bagaimana cara meresetnya? tolong ya",lupa_pin,formal,F0
+"permisi, Bagaimana mengganti PIN aplikasi ND Mobile yang terlupa? mohon dibantu",lupa_pin,formal,F1
+"min, Mohon bantuan reset PIN untuk mobile banking.?",lupa_pin,formal,F3
+"selamat siang, Bagaimana mengganti PIN aplikasi ND Mobile yang terlupa??",lupa_pin,formal,F1
+"selamat siang, Mohon bantuan reset PIN untuk mobile banking. tolong ya",lupa_pin,formal,F3
+"selamat siang, PIN internet banking saya terblokir karena salah memasukkan, apa solusinya??",lupa_pin,formal,F2
+"selamat siang, PIN mobile banking saya terblokir karena salah memasukkan, apa solusinya? terima kasih",lupa_pin,formal,F2
+"PIN internet banking saya terblokir karena salah memasukkan, apa solusinya?",lupa_pin,formal,F2
+"halo, Mohon bantuan reset PIN untuk internet banking. ya",lupa_pin,formal,F3
+"halo, PIN internet banking saya terblokir karena salah memasukkan, apa solusinya? mohon dibantu",lupa_pin,formal,F2
+"permisi, Mohon bantuan reset PIN untuk aplikasi ND Mobile.",lupa_pin,formal,F3
+"kak, PIN aplikasi ND Mobile saya terblokir karena salah memasukkan, apa solusinya??",lupa_pin,formal,F2
+"kak, PIN mobile banking saya terblokir karena salah memasukkan, apa solusinya? ya",lupa_pin,formal,F2
+"selamat siang, PIN mobile banking saya terblokir karena salah memasukkan, apa solusinya?",lupa_pin,formal,F2
+Bagaimana mengganti PIN internet banking yang terlupa?,lupa_pin,formal,F1
+Bagaimana mengganti PIN aplikasi ND Mobile yang terlupa??,lupa_pin,formal,F1
+Mohon bantuan reset PIN untuk mobile banking. mohon dibantu,lupa_pin,formal,F3
+"permisi, Bagaimana mengganti PIN aplikasi ND Mobile yang terlupa??",lupa_pin,formal,F1
+"min, Bagaimana mengganti PIN aplikasi ND Mobile yang terlupa??",lupa_pin,formal,F1
+"min, Saya lupa PIN internet banking, bagaimana cara meresetnya?",lupa_pin,formal,F0
+"Saya lupa PIN mobile banking, bagaimana cara meresetnya? ya",lupa_pin,formal,F0
+"min, Mohon bantuan reset PIN untuk internet banking. ya",lupa_pin,formal,F3
+"PIN internet banking saya terblokir karena salah memasukkan, apa solusinya? mohon dibantu",lupa_pin,formal,F2
+"halo, Saya lupa PIN internet banking, bagaimana cara meresetnya? mohon dibantu",lupa_pin,formal,F0
+Mohon bantuan reset PIN untuk aplikasi ND Mobile.,lupa_pin,formal,F3
+"halo, Saya lupa PIN aplikasi ND Mobile, bagaimana cara meresetnya??",lupa_pin,formal,F0
+"kak, PIN internet banking saya terblokir karena salah memasukkan, apa solusinya? terima kasih",lupa_pin,formal,F2
+"selamat siang, PIN mobile banking saya terblokir karena salah memasukkan, apa solusinya? mohon dibantu",lupa_pin,formal,F2
+"min, pin aplikasi ND Mobile gw lupa total",lupa_pin,informal,I3
+"kak, pin mobile banking gw lupa total tolong ya",lupa_pin,informal,I3
+cara reset pin aplikasi ND Mobile kak,lupa_pin,informal,I2
+"min, pin aplikasi ND Mobile gw lupa total mohon dibantu",lupa_pin,informal,I3
+"halo, lupa pin internet banking gmn dong",lupa_pin,informal,I0
+"kak, lupa pin aplikasi ND Mobile gmn dong",lupa_pin,informal,I0
+"kak, pin aplikasi ND Mobile gw lupa total?",lupa_pin,informal,I3
+"kak, lupa pin internet banking gmn dong",lupa_pin,informal,I0
+pin aplikasi ND Mobile keblokir salah masukin 3x?,lupa_pin,informal,I1
+"permisi, cara reset pin aplikasi ND Mobile kak ya",lupa_pin,informal,I2
+"min, pin internet banking keblokir salah masukin 3x ya",lupa_pin,informal,I1
+"selamat siang, lupa pin internet banking gmn dong terima kasih",lupa_pin,informal,I0
+"selamat siang, lupa pin internet banking gmn dong mohon dibantu",lupa_pin,informal,I0
+"selamat siang, pin mobile banking keblokir salah masukin 3x terima kasih",lupa_pin,informal,I1
+pin internet banking gw lupa total mohon dibantu,lupa_pin,informal,I3
+pin mobile banking gw lupa total tolong ya,lupa_pin,informal,I3
+"selamat siang, pin internet banking keblokir salah masukin 3x",lupa_pin,informal,I1
+"kak, pin mobile banking gw lupa total tolong ya",lupa_pin,informal,I3
+"min, cara reset pin mobile banking kak mohon dibantu",lupa_pin,informal,I2
+lupa pin internet banking gmn dong,lupa_pin,informal,I0
+lupa pin aplikasi ND Mobile gmn dong tolong ya,lupa_pin,informal,I0
+"min, pin internet banking keblokir salah masukin 3x?",lupa_pin,informal,I1
+"halo, pin aplikasi ND Mobile gw lupa total tolong ya",lupa_pin,informal,I3
+"kak, lupa pin mobile banking gmn dong?",lupa_pin,informal,I0
+cara reset pin aplikasi ND Mobile kak mohon dibantu,lupa_pin,informal,I2
+"kak, pin mobile banking keblokir salah masukin 3x terima kasih",lupa_pin,informal,I1
+"kak, pin aplikasi ND Mobile gw lupa total mohon dibantu",lupa_pin,informal,I3
+"min, pin aplikasi ND Mobile gw lupa total terima kasih",lupa_pin,informal,I3
+"halo, pin mobile banking keblokir salah masukin 3x",lupa_pin,informal,I1
+"selamat siang, pin mobile banking gw lupa total",lupa_pin,informal,I3
+"selamat siang, lupa pin internet banking gmn dong?",lupa_pin,informal,I0
+lupa pin aplikasi ND Mobile gmn dong tolong ya,lupa_pin,informal,I0
+"selamat siang, pin mobile banking keblokir salah masukin 3x mohon dibantu",lupa_pin,informal,I1
+cara reset pin aplikasi ND Mobile kak mohon dibantu,lupa_pin,informal,I2
+cara reset pin internet banking kak mohon dibantu,lupa_pin,informal,I2
+"permisi, pin mobile banking keblokir salah masukin 3x mohon dibantu",lupa_pin,informal,I1
+"kak, pin internet banking keblokir salah masukin 3x tolong ya",lupa_pin,informal,I1
+"halo, lupa pin aplikasi ND Mobile gmn dong ya",lupa_pin,informal,I0
+"kak, cara reset pin mobile banking kak terima kasih",lupa_pin,informal,I2
+pin mobile banking gw lupa total ya,lupa_pin,informal,I3
+Mohon bantuan reset PIN untuk mboile banking.,lupa_pin,typo,F3
+pin aplkasi ND Mobile keblokir alah masuikn 3x,lupa_pin,typo,I1
+Mohon bantuan rseet PIN untk aplikasi ND Mobile.,lupa_pin,typo,F3
+cara reset pin aplikasi ND Mobile kak,lupa_pin,typo,I2
+Bagaimana mengganti PIN aplikasi ND Moible yang terlupa?,lupa_pin,typo,F1
+cara reset pin mobile banking kak,lupa_pin,typo,I2
+lupa pin internet banking gmn dong,lupa_pin,typo,I0
+"PIN mobile bankin saya terblokir karena salah meamsukkan, apa solusinya?",lupa_pin,typo,F2
+pin internet banking keblokir sala masukin 3x,lupa_pin,typo,I1
+lupa pin mobile banking gmn dong,lupa_pin,typo,I0
+"PIN internet banking saya terblokir karena salah memasukkan, apa solusinya?",lupa_pin,typo,F2
+Bagaimna mengganti PIN mobile banking yan terlupa?,lupa_pin,typo,F1
+pin internte banking keblokir salah masukin 3x,lupa_pin,typo,I1
+lua pin itnernet banking gmn dong,lupa_pin,typo,I0
+Bagaimana mengganti PIN internet banking yang terluap?,lupa_pin,typo,F1
+Bagaimna mnegganti PIN aplikasi ND Mobile yang terlpa?,lupa_pin,typo,F1
+pin aplikasi ND Mobile gw lupa total,lupa_pin,typo,I3
+Mohon bantuan reset PIN untuk mobile bankng.,lupa_pin,typo,F3
+pin moblie banking gw upa total,lupa_pin,typo,I3
+Bagaimana menggati PIN aplkasi ND Moblie ynag terlupa?,lupa_pin,typo,F1
+Apakah limit transfer aplikasi ND Mobile dapat diubah? terima kasih,limit_transfer,formal,F3
+"halo, Apakah limit transfer aplikasi ND Mobile dapat diubah? terima kasih",limit_transfer,formal,F3
+"kak, Bagaimana cara menaikkan limit transfer di internet banking? mohon dibantu",limit_transfer,formal,F1
+"permisi, Bagaimana cara menaikkan limit transfer di aplikasi ND Mobile?",limit_transfer,formal,F1
+"halo, Apakah limit transfer aplikasi ND Mobile dapat diubah? tolong ya",limit_transfer,formal,F3
+"permisi, Mohon informasi limit transaksi harian mobile banking. terima kasih",limit_transfer,formal,F2
+"selamat siang, Mohon informasi limit transaksi harian aplikasi ND Mobile. terima kasih",limit_transfer,formal,F2
+"permisi, Bagaimana cara menaikkan limit transfer di internet banking??",limit_transfer,formal,F1
+"selamat siang, Apakah limit transfer aplikasi ND Mobile dapat diubah? terima kasih",limit_transfer,formal,F3
+"halo, Apakah limit transfer mobile banking dapat diubah? mohon dibantu",limit_transfer,formal,F3
+"kak, Bagaimana cara menaikkan limit transfer di internet banking? tolong ya",limit_transfer,formal,F1
+"permisi, Bagaimana cara menaikkan limit transfer di mobile banking? ya",limit_transfer,formal,F1
+"kak, Apakah limit transfer internet banking dapat diubah? terima kasih",limit_transfer,formal,F3
+"halo, Bagaimana cara menaikkan limit transfer di internet banking? tolong ya",limit_transfer,formal,F1
+Apakah limit transfer aplikasi ND Mobile dapat diubah? mohon dibantu,limit_transfer,formal,F3
+"selamat siang, Apakah limit transfer aplikasi ND Mobile dapat diubah? mohon dibantu",limit_transfer,formal,F3
+"min, Berapa batas maksimal transfer harian melalui internet banking? mohon dibantu",limit_transfer,formal,F0
+Berapa batas maksimal transfer harian melalui internet banking? terima kasih,limit_transfer,formal,F0
+"kak, Bagaimana cara menaikkan limit transfer di internet banking??",limit_transfer,formal,F1
+"min, Apakah limit transfer mobile banking dapat diubah?",limit_transfer,formal,F3
+"halo, Berapa batas maksimal transfer harian melalui internet banking? mohon dibantu",limit_transfer,formal,F0
+"permisi, Bagaimana cara menaikkan limit transfer di aplikasi ND Mobile? ya",limit_transfer,formal,F1
+"halo, Bagaimana cara menaikkan limit transfer di mobile banking? terima kasih",limit_transfer,formal,F1
+Apakah limit transfer mobile banking dapat diubah? terima kasih,limit_transfer,formal,F3
+"halo, Mohon informasi limit transaksi harian internet banking. tolong ya",limit_transfer,formal,F2
+"permisi, Mohon informasi limit transaksi harian internet banking.?",limit_transfer,formal,F2
+"halo, Apakah limit transfer mobile banking dapat diubah? ya",limit_transfer,formal,F3
+Berapa batas maksimal transfer harian melalui mobile banking??,limit_transfer,formal,F0
+"kak, Bagaimana cara menaikkan limit transfer di mobile banking? mohon dibantu",limit_transfer,formal,F1
+"halo, Bagaimana cara menaikkan limit transfer di aplikasi ND Mobile?",limit_transfer,formal,F1
+"kak, Apakah limit transfer internet banking dapat diubah??",limit_transfer,formal,F3
+"permisi, Apakah limit transfer internet banking dapat diubah?",limit_transfer,formal,F3
+"selamat siang, Apakah limit transfer mobile banking dapat diubah??",limit_transfer,formal,F3
+Bagaimana cara menaikkan limit transfer di mobile banking? mohon dibantu,limit_transfer,formal,F1
+"min, Berapa batas maksimal transfer harian melalui aplikasi ND Mobile? terima kasih",limit_transfer,formal,F0
+"permisi, Bagaimana cara menaikkan limit transfer di internet banking? ya",limit_transfer,formal,F1
+"selamat siang, Apakah limit transfer internet banking dapat diubah? tolong ya",limit_transfer,formal,F3
+"selamat siang, Apakah limit transfer aplikasi ND Mobile dapat diubah? ya",limit_transfer,formal,F3
+"selamat siang, Apakah limit transfer internet banking dapat diubah? ya",limit_transfer,formal,F3
+"selamat siang, Mohon informasi limit transaksi harian internet banking.",limit_transfer,formal,F2
+"tf gagal katanya lewat limit, maks brp sih di mobile banking",limit_transfer,informal,I2
+"kak, tf gagal katanya lewat limit, maks brp sih di aplikasi ND Mobile tolong ya",limit_transfer,informal,I2
+"selamat siang, mau naikin limit transfer mobile banking gmn tolong ya",limit_transfer,informal,I1
+"selamat siang, mau naikin limit transfer aplikasi ND Mobile gmn",limit_transfer,informal,I1
+"halo, mau naikin limit transfer mobile banking gmn ya",limit_transfer,informal,I1
+"tf gagal katanya lewat limit, maks brp sih di mobile banking ya",limit_transfer,informal,I2
+"selamat siang, limit aplikasi ND Mobile bisa digedein ga tolong ya",limit_transfer,informal,I3
+"permisi, limit aplikasi ND Mobile bisa digedein ga",limit_transfer,informal,I3
+"selamat siang, limit tf aplikasi ND Mobile sehari brp",limit_transfer,informal,I0
+"tf gagal katanya lewat limit, maks brp sih di mobile banking ya",limit_transfer,informal,I2
+"selamat siang, limit internet banking bisa digedein ga mohon dibantu",limit_transfer,informal,I3
+"selamat siang, limit tf internet banking sehari brp ya",limit_transfer,informal,I0
+"selamat siang, tf gagal katanya lewat limit, maks brp sih di aplikasi ND Mobile mohon dibantu",limit_transfer,informal,I2
+"permisi, mau naikin limit transfer internet banking gmn ya",limit_transfer,informal,I1
+"halo, mau naikin limit transfer aplikasi ND Mobile gmn terima kasih",limit_transfer,informal,I1
+"permisi, limit tf mobile banking sehari brp ya",limit_transfer,informal,I0
+"min, tf gagal katanya lewat limit, maks brp sih di internet banking tolong ya",limit_transfer,informal,I2
+"selamat siang, mau naikin limit transfer mobile banking gmn ya",limit_transfer,informal,I1
+"selamat siang, limit tf aplikasi ND Mobile sehari brp mohon dibantu",limit_transfer,informal,I0
+"halo, mau naikin limit transfer aplikasi ND Mobile gmn mohon dibantu",limit_transfer,informal,I1
+"min, tf gagal katanya lewat limit, maks brp sih di mobile banking",limit_transfer,informal,I2
+limit mobile banking bisa digedein ga?,limit_transfer,informal,I3
+mau naikin limit transfer aplikasi ND Mobile gmn ya,limit_transfer,informal,I1
+"min, mau naikin limit transfer aplikasi ND Mobile gmn",limit_transfer,informal,I1
+"kak, tf gagal katanya lewat limit, maks brp sih di aplikasi ND Mobile",limit_transfer,informal,I2
+"permisi, limit tf aplikasi ND Mobile sehari brp?",limit_transfer,informal,I0
+"permisi, tf gagal katanya lewat limit, maks brp sih di internet banking",limit_transfer,informal,I2
+"kak, limit tf internet banking sehari brp?",limit_transfer,informal,I0
+"min, tf gagal katanya lewat limit, maks brp sih di aplikasi ND Mobile",limit_transfer,informal,I2
+"min, limit aplikasi ND Mobile bisa digedein ga terima kasih",limit_transfer,informal,I3
+"halo, tf gagal katanya lewat limit, maks brp sih di mobile banking mohon dibantu",limit_transfer,informal,I2
+"min, limit mobile banking bisa digedein ga",limit_transfer,informal,I3
+"kak, limit tf mobile banking sehari brp ya",limit_transfer,informal,I0
+"permisi, mau naikin limit transfer aplikasi ND Mobile gmn",limit_transfer,informal,I1
+"kak, mau naikin limit transfer aplikasi ND Mobile gmn",limit_transfer,informal,I1
+"halo, tf gagal katanya lewat limit, maks brp sih di internet banking?",limit_transfer,informal,I2
+mau naikin limit transfer aplikasi ND Mobile gmn?,limit_transfer,informal,I1
+"permisi, mau naikin limit transfer internet banking gmn",limit_transfer,informal,I1
+limit tf mobile banking sehari brp mohon dibantu,limit_transfer,informal,I0
+"selamat siang, mau naikin limit transfer mobile banking gmn",limit_transfer,informal,I1
+mau naiin imit transer internet bnaking gmn,limit_transfer,typo,I1
+Mhon informasi limit transaksi harain internet banking.,limit_transfer,typo,F2
+Apakah limit transfer mobile banking daapt diubah?,limit_transfer,typo,F3
+Apakah limit transfer intenet banknig dapat diubah?,limit_transfer,typo,F3
+limit tf mobile banking sehari brp,limit_transfer,typo,I0
+mau naikin limit transfer aplikasi ND Mobile gmn,limit_transfer,typo,I1
+agaimana cara menaikkan limit transfer di mobile banking?,limit_transfer,typo,F1
+Mhon informasi liimt transaksi harian aplikasi ND Mobil.,limit_transfer,typo,F2
+"tf gagal kataya lewat limit, maks brp sih di mobile bakning",limit_transfer,typo,I2
+limit tf mobile anking sehari brp,limit_transfer,typo,I0
+Bagaimana cara menaikkan limi tarnsfer di iternet banknig?,limit_transfer,typo,F1
+Beapa batas maksimla transfr hraian melalui mobile banking?,limit_transfer,typo,F0
+Bagaimana cara emnaikkan limit transfe di mobile banking?,limit_transfer,typo,F1
+Bagaimana cara menaikkan limit transfer di mobile banking?,limit_transfer,typo,F1
+Apaakh limi transfer mobile banking dapat diuba?,limit_transfer,typo,F3
+"tf gagal katnaya lewat limit, mkas brp sih di aplikasi ND Mobile",limit_transfer,typo,I2
+Bagaimnaa ara menaikkan limit trnasfer di internet banking?,limit_transfer,typo,F1
+mau naikin ilmit tarnsfer aplikasi ND Moible gmn,limit_transfer,typo,I1
+Apakah lmit transfer aplikasi ND Mobile daapt diuba?h,limit_transfer,typo,F3
+Apkah limit transfer internt banking dapat diubah?,limit_transfer,typo,F3
+"permisi, Berapa biaya transfer antarbank melalui mobile banking?",biaya_transfer,formal,F0
+"min, Berapa biaya transfer antarbank melalui mobile banking? ya",biaya_transfer,formal,F0
+"halo, Berapa biaya kirim uang ke rekening bank lain via internet banking?",biaya_transfer,formal,F3
+"min, Mohon informasi tarif transfer ke bank lain.",biaya_transfer,formal,F2
+"min, Berapa biaya kirim uang ke rekening bank lain via aplikasi ND Mobile?",biaya_transfer,formal,F3
+"permisi, Berapa biaya transfer antarbank melalui internet banking? tolong ya",biaya_transfer,formal,F0
+"permisi, Berapa biaya kirim uang ke rekening bank lain via internet banking? tolong ya",biaya_transfer,formal,F3
+"halo, Apakah transfer BI-FAST di aplikasi ND Mobile dikenakan biaya? terima kasih",biaya_transfer,formal,F1
+Berapa biaya kirim uang ke rekening bank lain via internet banking? mohon dibantu,biaya_transfer,formal,F3
+"kak, Apakah transfer BI-FAST di aplikasi ND Mobile dikenakan biaya? mohon dibantu",biaya_transfer,formal,F1
+Berapa biaya kirim uang ke rekening bank lain via aplikasi ND Mobile?,biaya_transfer,formal,F3
+Berapa biaya kirim uang ke rekening bank lain via mobile banking??,biaya_transfer,formal,F3
+"permisi, Berapa biaya transfer antarbank melalui aplikasi ND Mobile? mohon dibantu",biaya_transfer,formal,F0
+"halo, Berapa biaya kirim uang ke rekening bank lain via aplikasi ND Mobile? tolong ya",biaya_transfer,formal,F3
+Mohon informasi tarif transfer ke bank lain.,biaya_transfer,formal,F2
+"min, Berapa biaya transfer antarbank melalui aplikasi ND Mobile? mohon dibantu",biaya_transfer,formal,F0
+"min, Mohon informasi tarif transfer ke bank lain.",biaya_transfer,formal,F2
+"kak, Apakah transfer BI-FAST di internet banking dikenakan biaya? ya",biaya_transfer,formal,F1
+"min, Berapa biaya transfer antarbank melalui aplikasi ND Mobile? terima kasih",biaya_transfer,formal,F0
+Apakah transfer BI-FAST di aplikasi ND Mobile dikenakan biaya? ya,biaya_transfer,formal,F1
+"selamat siang, Mohon informasi tarif transfer ke bank lain. terima kasih",biaya_transfer,formal,F2
+"selamat siang, Apakah transfer BI-FAST di internet banking dikenakan biaya? terima kasih",biaya_transfer,formal,F1
+"permisi, Apakah transfer BI-FAST di mobile banking dikenakan biaya?",biaya_transfer,formal,F1
+Apakah transfer BI-FAST di mobile banking dikenakan biaya? terima kasih,biaya_transfer,formal,F1
+"min, Apakah transfer BI-FAST di internet banking dikenakan biaya?",biaya_transfer,formal,F1
+Mohon informasi tarif transfer ke bank lain.?,biaya_transfer,formal,F2
+"min, Apakah transfer BI-FAST di aplikasi ND Mobile dikenakan biaya?",biaya_transfer,formal,F1
+"kak, Mohon informasi tarif transfer ke bank lain.",biaya_transfer,formal,F2
+"halo, Mohon informasi tarif transfer ke bank lain.?",biaya_transfer,formal,F2
+"min, Berapa biaya kirim uang ke rekening bank lain via internet banking? terima kasih",biaya_transfer,formal,F3
+"kak, Apakah transfer BI-FAST di internet banking dikenakan biaya? ya",biaya_transfer,formal,F1
+Mohon informasi tarif transfer ke bank lain. tolong ya,biaya_transfer,formal,F2
+"kak, Mohon informasi tarif transfer ke bank lain.",biaya_transfer,formal,F2
+"kak, Berapa biaya transfer antarbank melalui internet banking?",biaya_transfer,formal,F0
+"selamat siang, Apakah transfer BI-FAST di mobile banking dikenakan biaya??",biaya_transfer,formal,F1
+"permisi, Berapa biaya transfer antarbank melalui internet banking?",biaya_transfer,formal,F0
+"halo, Apakah transfer BI-FAST di internet banking dikenakan biaya?",biaya_transfer,formal,F1
+"permisi, Mohon informasi tarif transfer ke bank lain.",biaya_transfer,formal,F2
+"halo, Berapa biaya transfer antarbank melalui internet banking?",biaya_transfer,formal,F0
+"permisi, Berapa biaya transfer antarbank melalui aplikasi ND Mobile?",biaya_transfer,formal,F0
+"permisi, kirim duit ke bank lain potong brp tolong ya",biaya_transfer,informal,I3
+"min, tf ke bank lain kena brp ya",biaya_transfer,informal,I0
+bi fast di mobile banking gratis ga terima kasih,biaya_transfer,informal,I1
+"halo, tf ke bank lain kena brp terima kasih",biaya_transfer,informal,I0
+"permisi, bi fast di mobile banking gratis ga mohon dibantu",biaya_transfer,informal,I1
+"halo, tf ke bank lain kena brp?",biaya_transfer,informal,I0
+"permisi, tf ke bank lain kena brp tolong ya",biaya_transfer,informal,I0
+bi fast di mobile banking gratis ga,biaya_transfer,informal,I1
+"kak, kirim duit ke bank lain potong brp mohon dibantu",biaya_transfer,informal,I3
+"kak, biaya transfer beda bank berapaan",biaya_transfer,informal,I2
+"permisi, tf ke bank lain kena brp",biaya_transfer,informal,I0
+"halo, tf ke bank lain kena brp terima kasih",biaya_transfer,informal,I0
+kirim duit ke bank lain potong brp,biaya_transfer,informal,I3
+biaya transfer beda bank berapaan ya,biaya_transfer,informal,I2
+"permisi, kirim duit ke bank lain potong brp",biaya_transfer,informal,I3
+kirim duit ke bank lain potong brp,biaya_transfer,informal,I3
+kirim duit ke bank lain potong brp terima kasih,biaya_transfer,informal,I3
+"min, bi fast di mobile banking gratis ga",biaya_transfer,informal,I1
+tf ke bank lain kena brp tolong ya,biaya_transfer,informal,I0
+"selamat siang, bi fast di internet banking gratis ga tolong ya",biaya_transfer,informal,I1
+"selamat siang, kirim duit ke bank lain potong brp",biaya_transfer,informal,I3
+"min, kirim duit ke bank lain potong brp mohon dibantu",biaya_transfer,informal,I3
+bi fast di mobile banking gratis ga,biaya_transfer,informal,I1
+bi fast di mobile banking gratis ga?,biaya_transfer,informal,I1
+kirim duit ke bank lain potong brp terima kasih,biaya_transfer,informal,I3
+"kak, biaya transfer beda bank berapaan mohon dibantu",biaya_transfer,informal,I2
+"selamat siang, kirim duit ke bank lain potong brp tolong ya",biaya_transfer,informal,I3
+"min, tf ke bank lain kena brp mohon dibantu",biaya_transfer,informal,I0
+kirim duit ke bank lain potong brp mohon dibantu,biaya_transfer,informal,I3
+tf ke bank lain kena brp ya,biaya_transfer,informal,I0
+"permisi, biaya transfer beda bank berapaan tolong ya",biaya_transfer,informal,I2
+kirim duit ke bank lain potong brp,biaya_transfer,informal,I3
+kirim duit ke bank lain potong brp,biaya_transfer,informal,I3
+"kak, tf ke bank lain kena brp",biaya_transfer,informal,I0
+"min, biaya transfer beda bank berapaan ya",biaya_transfer,informal,I2
+"min, kirim duit ke bank lain potong brp ya",biaya_transfer,informal,I3
+bi fast di aplikasi ND Mobile gratis ga ya,biaya_transfer,informal,I1
+"halo, biaya transfer beda bank berapaan?",biaya_transfer,informal,I2
+tf ke bank lain kena brp?,biaya_transfer,informal,I0
+"min, kirim duit ke bank lain potong brp mohon dibantu",biaya_transfer,informal,I3
+Mohon niformasi traif transfer ke bank lain.,biaya_transfer,typo,F2
+Berapa biaya ikrim uang ke rekening bank lain via aplikasi ND Mobile?,biaya_transfer,typo,F3
+Apakh transfer B-IFAST di aplikasi ND Mobile ikenakan biaya?,biaya_transfer,typo,F1
+Mohon infomrasi tarif transfer ke bank lain.,biaya_transfer,typo,F2
+kirim duit ke bank lan potong brp,biaya_transfer,typo,I3
+tf ke bank lain kena brp,biaya_transfer,typo,I0
+tf ke bank lain kena brp,biaya_transfer,typo,I0
+Mohon informasi tarif transfer ke bank lain.,biaya_transfer,typo,F2
+Beraap biaya kirim uang ke rekening bakn lain via inernet banking?,biaya_transfer,typo,F3
+Moon infomrasi tarif transfer ke bank lain.,biaya_transfer,typo,F2
+Apakah transfer B-FAST di internet banking dikenakan baya?,biaya_transfer,typo,F1
+Mohon informasi tarif transfre ke bank lain.,biaya_transfer,typo,F2
+Moon inofrmasi tarif transfre ke ban lain.,biaya_transfer,typo,F2
+biay trnasfer beda bank berapaan,biaya_transfer,typo,I2
+Berapa biaya kirim uang ke rekening bank alin via mobile banking?,biaya_transfer,typo,F3
+bi fast di moblie bnking gratis ga,biaya_transfer,typo,I1
+eBrapa biaya transfer antarbank melalui mobile bnking?,biaya_transfer,typo,F0
+Berapa biaya transfer antarbank melaliu mobile bankin?,biaya_transfer,typo,F0
+Apakah transfer BI-FAST di aplikasi ND Mobile dikenakan biaya?,biaya_transfer,typo,F1
+Berapa biaya kirmi uang ke rekening abnk lain via mobile banking?,biaya_transfer,typo,F3
+"Saldo sudah terpotong tetapi transfer gagal, apa yang harus dilakukan??",status_transfer,formal,F1
+"halo, Transfer saya belum masuk ke rekening tujuan, bagaimana mengeceknya? terima kasih",status_transfer,formal,F0
+"permisi, Berapa lama dana transfer yang tertunda akan dikembalikan? ya",status_transfer,formal,F2
+"min, Transfer saya belum masuk ke rekening tujuan, bagaimana mengeceknya? terima kasih",status_transfer,formal,F0
+"kak, Bagaimana cara melacak status transfer di mobile banking?",status_transfer,formal,F3
+"kak, Saldo sudah terpotong tetapi transfer gagal, apa yang harus dilakukan? terima kasih",status_transfer,formal,F1
+"selamat siang, Bagaimana cara melacak status transfer di mobile banking? terima kasih",status_transfer,formal,F3
+Berapa lama dana transfer yang tertunda akan dikembalikan? tolong ya,status_transfer,formal,F2
+"min, Berapa lama dana transfer yang tertunda akan dikembalikan? ya",status_transfer,formal,F2
+"kak, Bagaimana cara melacak status transfer di mobile banking??",status_transfer,formal,F3
+"min, Transfer saya belum masuk ke rekening tujuan, bagaimana mengeceknya? mohon dibantu",status_transfer,formal,F0
+"min, Bagaimana cara melacak status transfer di aplikasi ND Mobile?",status_transfer,formal,F3
+"min, Bagaimana cara melacak status transfer di mobile banking? ya",status_transfer,formal,F3
+"permisi, Saldo sudah terpotong tetapi transfer gagal, apa yang harus dilakukan? tolong ya",status_transfer,formal,F1
+"Transfer saya belum masuk ke rekening tujuan, bagaimana mengeceknya?",status_transfer,formal,F0
+"kak, Saldo sudah terpotong tetapi transfer gagal, apa yang harus dilakukan??",status_transfer,formal,F1
+"permisi, Transfer saya belum masuk ke rekening tujuan, bagaimana mengeceknya? tolong ya",status_transfer,formal,F0
+"kak, Berapa lama dana transfer yang tertunda akan dikembalikan?",status_transfer,formal,F2
+"Transfer saya belum masuk ke rekening tujuan, bagaimana mengeceknya? ya",status_transfer,formal,F0
+"min, Bagaimana cara melacak status transfer di mobile banking? ya",status_transfer,formal,F3
+"halo, Bagaimana cara melacak status transfer di aplikasi ND Mobile?",status_transfer,formal,F3
+"selamat siang, Saldo sudah terpotong tetapi transfer gagal, apa yang harus dilakukan? ya",status_transfer,formal,F1
+"Saldo sudah terpotong tetapi transfer gagal, apa yang harus dilakukan? tolong ya",status_transfer,formal,F1
+"min, Transfer saya belum masuk ke rekening tujuan, bagaimana mengeceknya?",status_transfer,formal,F0
+"kak, Bagaimana cara melacak status transfer di mobile banking? tolong ya",status_transfer,formal,F3
+Bagaimana cara melacak status transfer di mobile banking? ya,status_transfer,formal,F3
+"min, Transfer saya belum masuk ke rekening tujuan, bagaimana mengeceknya? terima kasih",status_transfer,formal,F0
+"kak, Saldo sudah terpotong tetapi transfer gagal, apa yang harus dilakukan? terima kasih",status_transfer,formal,F1
+"min, Transfer saya belum masuk ke rekening tujuan, bagaimana mengeceknya? mohon dibantu",status_transfer,formal,F0
+"kak, Bagaimana cara melacak status transfer di internet banking? tolong ya",status_transfer,formal,F3
+"Transfer saya belum masuk ke rekening tujuan, bagaimana mengeceknya? terima kasih",status_transfer,formal,F0
+"min, Berapa lama dana transfer yang tertunda akan dikembalikan? mohon dibantu",status_transfer,formal,F2
+"kak, Berapa lama dana transfer yang tertunda akan dikembalikan? tolong ya",status_transfer,formal,F2
+"min, Saldo sudah terpotong tetapi transfer gagal, apa yang harus dilakukan? tolong ya",status_transfer,formal,F1
+"halo, Transfer saya belum masuk ke rekening tujuan, bagaimana mengeceknya?",status_transfer,formal,F0
+Bagaimana cara melacak status transfer di internet banking? terima kasih,status_transfer,formal,F3
+"min, Transfer saya belum masuk ke rekening tujuan, bagaimana mengeceknya? ya",status_transfer,formal,F0
+"min, Transfer saya belum masuk ke rekening tujuan, bagaimana mengeceknya? mohon dibantu",status_transfer,formal,F0
+"permisi, Saldo sudah terpotong tetapi transfer gagal, apa yang harus dilakukan?",status_transfer,formal,F1
+"min, Bagaimana cara melacak status transfer di internet banking? ya",status_transfer,formal,F3
+"kak, transferan nyangkut nih gmn ya",status_transfer,informal,I1
+transferan nyangkut nih gmn mohon dibantu,status_transfer,informal,I1
+"selamat siang, duit kepotong tapi tf gagal, balik kapan?",status_transfer,informal,I2
+"halo, transferan nyangkut nih gmn tolong ya",status_transfer,informal,I1
+transferan nyangkut nih gmn?,status_transfer,informal,I1
+"min, duit kepotong tapi tf gagal, balik kapan?",status_transfer,informal,I2
+transferan nyangkut nih gmn terima kasih,status_transfer,informal,I1
+"kak, duit kepotong tapi tf gagal, balik kapan",status_transfer,informal,I2
+"kak, duit kepotong tapi tf gagal, balik kapan tolong ya",status_transfer,informal,I2
+"kak, cek status tf di aplikasi ND Mobile dmn ya",status_transfer,informal,I3
+"min, cek status tf di mobile banking dmn",status_transfer,informal,I3
+cek status tf di mobile banking dmn,status_transfer,informal,I3
+"min, duit kepotong tapi tf gagal, balik kapan terima kasih",status_transfer,informal,I2
+"min, transferan nyangkut nih gmn",status_transfer,informal,I1
+"halo, tf udh kepotong tp blm masuk ya",status_transfer,informal,I0
+"kak, transferan nyangkut nih gmn",status_transfer,informal,I1
+"kak, duit kepotong tapi tf gagal, balik kapan tolong ya",status_transfer,informal,I2
+"min, cek status tf di internet banking dmn",status_transfer,informal,I3
+"kak, tf udh kepotong tp blm masuk ya",status_transfer,informal,I0
+"min, cek status tf di internet banking dmn?",status_transfer,informal,I3
+"min, duit kepotong tapi tf gagal, balik kapan mohon dibantu",status_transfer,informal,I2
+"min, transferan nyangkut nih gmn tolong ya",status_transfer,informal,I1
+"kak, transferan nyangkut nih gmn?",status_transfer,informal,I1
+"permisi, tf udh kepotong tp blm masuk mohon dibantu",status_transfer,informal,I0
+"duit kepotong tapi tf gagal, balik kapan",status_transfer,informal,I2
+"permisi, duit kepotong tapi tf gagal, balik kapan",status_transfer,informal,I2
+"selamat siang, duit kepotong tapi tf gagal, balik kapan ya",status_transfer,informal,I2
+"permisi, duit kepotong tapi tf gagal, balik kapan",status_transfer,informal,I2
+"selamat siang, duit kepotong tapi tf gagal, balik kapan",status_transfer,informal,I2
+"permisi, transferan nyangkut nih gmn",status_transfer,informal,I1
+"duit kepotong tapi tf gagal, balik kapan terima kasih",status_transfer,informal,I2
+"halo, duit kepotong tapi tf gagal, balik kapan tolong ya",status_transfer,informal,I2
+tf udh kepotong tp blm masuk,status_transfer,informal,I0
+transferan nyangkut nih gmn ya,status_transfer,informal,I1
+"permisi, tf udh kepotong tp blm masuk terima kasih",status_transfer,informal,I0
+"selamat siang, tf udh kepotong tp blm masuk tolong ya",status_transfer,informal,I0
+cek status tf di mobile banking dmn terima kasih,status_transfer,informal,I3
+tf udh kepotong tp blm masuk,status_transfer,informal,I0
+tf udh kepotong tp blm masuk ya,status_transfer,informal,I0
+"min, cek status tf di internet banking dmn ya",status_transfer,informal,I3
+"duit kepotng api tf gagal, balik kapan",status_transfer,typo,I2
+Bagaimana cara melacak status ransfer di aplikasi ND Mobile?,status_transfer,typo,F3
+"Saldo sudah terpotong tetapi transfer gagal, apa yng harus dilakuakn?",status_transfer,typo,F1
+tf udh kepotong tp blm masuk,status_transfer,typo,I0
+Berapa lama dana trasfer yang tertunda akan dikembalikan?,status_transfer,typo,F2
+Berapa lama ana transfer yang tertunda akan dikembalikan?,status_transfer,typo,F2
+tf udh kepotong tp blm masuk,status_transfer,typo,I0
+"Saldo sudah terpotong tetapi transfer gagal, apa yang harus dilakukan?",status_transfer,typo,F1
+"Transfer saya belum masuk ke rekening tujuan, bagaimana mengeceknya?",status_transfer,typo,F0
+cek sttus tf di mobile banking dmn,status_transfer,typo,I3
+"Saldo sudah terpotong tetapi transfer aggal, apa yang harus dilakukan?",status_transfer,typo,F1
+Berapa lama dana tranfser yang tertunda akan dikembalikan?,status_transfer,typo,F2
+Beraap lama dana transfer yang tertunda akan dikembailkan?,status_transfer,typo,F2
+Bagiamana cara melacak status transfer di apliksi ND Mobile?,status_transfer,typo,F3
+tf udh kepotong tp blm masuk,status_transfer,typo,I0
+tf udh kepotong tp blm msuk,status_transfer,typo,I0
+cek status tf di mobile banking dmn,status_transfer,typo,I3
+"duit kepotong atpi tf gagal, balik kpaan",status_transfer,typo,I2
+Berapa alma dana trasnfer yang tertunda akn dikembalikan?,status_transfer,typo,F2
+Bagaimana craa melacak status transfer di aplikasi ND Mobile?,status_transfer,typo,F3
+"permisi, Mesin ATM menahan kartu kredit saya, mohon bantuan.",kartu_tertelan,formal,F2
+"permisi, Prosedur penggantian kartu yang tertelan mesin ATM?",kartu_tertelan,formal,F3
+"min, Prosedur penggantian kartu yang tertelan mesin ATM?",kartu_tertelan,formal,F3
+"selamat siang, Prosedur penggantian kartu yang tertelan mesin ATM? mohon dibantu",kartu_tertelan,formal,F3
+"kartu ATM saya tertelan di mesin ATM, apa yang harus saya lakukan? mohon dibantu",kartu_tertelan,formal,F0
+"min, kartu kredit saya tertelan di mesin ATM, apa yang harus saya lakukan? mohon dibantu",kartu_tertelan,formal,F0
+"halo, Prosedur penggantian kartu yang tertelan mesin ATM? tolong ya",kartu_tertelan,formal,F3
+"min, Bagaimana mengambil kembali kartu yang tertelan ATM? mohon dibantu",kartu_tertelan,formal,F1
+"permisi, kartu debit saya tertelan di mesin ATM, apa yang harus saya lakukan? ya",kartu_tertelan,formal,F0
+"min, Bagaimana mengambil kembali kartu yang tertelan ATM? mohon dibantu",kartu_tertelan,formal,F1
+"halo, Prosedur penggantian kartu yang tertelan mesin ATM??",kartu_tertelan,formal,F3
+"selamat siang, kartu kredit saya tertelan di mesin ATM, apa yang harus saya lakukan?",kartu_tertelan,formal,F0
+"kak, Prosedur penggantian kartu yang tertelan mesin ATM? tolong ya",kartu_tertelan,formal,F3
+"Mesin ATM menahan kartu debit saya, mohon bantuan. mohon dibantu",kartu_tertelan,formal,F2
+"halo, Mesin ATM menahan kartu kredit saya, mohon bantuan. terima kasih",kartu_tertelan,formal,F2
+"kak, Mesin ATM menahan kartu ATM saya, mohon bantuan. mohon dibantu",kartu_tertelan,formal,F2
+Prosedur penggantian kartu yang tertelan mesin ATM? tolong ya,kartu_tertelan,formal,F3
+"halo, Mesin ATM menahan kartu kredit saya, mohon bantuan. tolong ya",kartu_tertelan,formal,F2
+"min, Bagaimana mengambil kembali kartu yang tertelan ATM?",kartu_tertelan,formal,F1
+"min, Prosedur penggantian kartu yang tertelan mesin ATM?",kartu_tertelan,formal,F3
+"min, Prosedur penggantian kartu yang tertelan mesin ATM??",kartu_tertelan,formal,F3
+"kartu ATM saya tertelan di mesin ATM, apa yang harus saya lakukan? ya",kartu_tertelan,formal,F0
+"min, kartu debit saya tertelan di mesin ATM, apa yang harus saya lakukan? tolong ya",kartu_tertelan,formal,F0
+"kartu ATM saya tertelan di mesin ATM, apa yang harus saya lakukan?",kartu_tertelan,formal,F0
+"kak, kartu ATM saya tertelan di mesin ATM, apa yang harus saya lakukan??",kartu_tertelan,formal,F0
+"kak, Mesin ATM menahan kartu kredit saya, mohon bantuan.?",kartu_tertelan,formal,F2
+"permisi, Prosedur penggantian kartu yang tertelan mesin ATM? ya",kartu_tertelan,formal,F3
+"Mesin ATM menahan kartu debit saya, mohon bantuan. mohon dibantu",kartu_tertelan,formal,F2
+"selamat siang, Bagaimana mengambil kembali kartu yang tertelan ATM? terima kasih",kartu_tertelan,formal,F1
+"kak, Bagaimana mengambil kembali kartu yang tertelan ATM? terima kasih",kartu_tertelan,formal,F1
+"halo, Prosedur penggantian kartu yang tertelan mesin ATM? mohon dibantu",kartu_tertelan,formal,F3
+"selamat siang, Bagaimana mengambil kembali kartu yang tertelan ATM?",kartu_tertelan,formal,F1
+"selamat siang, kartu ATM saya tertelan di mesin ATM, apa yang harus saya lakukan? mohon dibantu",kartu_tertelan,formal,F0
+"halo, Mesin ATM menahan kartu ATM saya, mohon bantuan.",kartu_tertelan,formal,F2
+"permisi, Prosedur penggantian kartu yang tertelan mesin ATM?",kartu_tertelan,formal,F3
+"selamat siang, Prosedur penggantian kartu yang tertelan mesin ATM? mohon dibantu",kartu_tertelan,formal,F3
+"halo, Mesin ATM menahan kartu debit saya, mohon bantuan. mohon dibantu",kartu_tertelan,formal,F2
+"kak, Mesin ATM menahan kartu ATM saya, mohon bantuan. tolong ya",kartu_tertelan,formal,F2
+"min, Bagaimana mengambil kembali kartu yang tertelan ATM? tolong ya",kartu_tertelan,formal,F1
+"permisi, kartu debit saya tertelan di mesin ATM, apa yang harus saya lakukan? tolong ya",kartu_tertelan,formal,F0
+"kak, kartu nyangkut di atm min tolong ya",kartu_tertelan,informal,I1
+"selamat siang, atm makan kartu aku ya",kartu_tertelan,informal,I2
+atm makan kartu aku?,kartu_tertelan,informal,I2
+atm makan kartu aku terima kasih,kartu_tertelan,informal,I2
+atm makan kartu aku?,kartu_tertelan,informal,I2
+"permisi, kartu nyangkut di atm min?",kartu_tertelan,informal,I1
+"min, kartu nyangkut di atm min",kartu_tertelan,informal,I1
+"min, kartu nyangkut di atm min ya",kartu_tertelan,informal,I1
+kartu debit ketelen atm gmn ngambilnya tolong ya,kartu_tertelan,informal,I0
+"min, kartu kredit ketelen atm gmn ngambilnya terima kasih",kartu_tertelan,informal,I0
+"permisi, atm makan kartu aku",kartu_tertelan,informal,I2
+"permisi, atm makan kartu aku",kartu_tertelan,informal,I2
+"permisi, kartu kredit ditelen mesin, hrs ke cabang ga terima kasih",kartu_tertelan,informal,I3
+"min, kartu kredit ditelen mesin, hrs ke cabang ga",kartu_tertelan,informal,I3
+"halo, kartu kredit ditelen mesin, hrs ke cabang ga?",kartu_tertelan,informal,I3
+"permisi, kartu nyangkut di atm min terima kasih",kartu_tertelan,informal,I1
+atm makan kartu aku terima kasih,kartu_tertelan,informal,I2
+"selamat siang, kartu ATM ditelen mesin, hrs ke cabang ga tolong ya",kartu_tertelan,informal,I3
+"kartu ATM ditelen mesin, hrs ke cabang ga terima kasih",kartu_tertelan,informal,I3
+"halo, kartu ATM ditelen mesin, hrs ke cabang ga",kartu_tertelan,informal,I3
+"min, kartu nyangkut di atm min ya",kartu_tertelan,informal,I1
+"selamat siang, kartu nyangkut di atm min",kartu_tertelan,informal,I1
+"permisi, kartu nyangkut di atm min tolong ya",kartu_tertelan,informal,I1
+"min, kartu nyangkut di atm min?",kartu_tertelan,informal,I1
+"min, atm makan kartu aku mohon dibantu",kartu_tertelan,informal,I2
+"permisi, kartu debit ketelen atm gmn ngambilnya",kartu_tertelan,informal,I0
+"min, kartu nyangkut di atm min",kartu_tertelan,informal,I1
+"kak, kartu ATM ditelen mesin, hrs ke cabang ga terima kasih",kartu_tertelan,informal,I3
+"halo, atm makan kartu aku terima kasih",kartu_tertelan,informal,I2
+"selamat siang, kartu nyangkut di atm min mohon dibantu",kartu_tertelan,informal,I1
+"min, kartu nyangkut di atm min?",kartu_tertelan,informal,I1
+"min, kartu kredit ditelen mesin, hrs ke cabang ga tolong ya",kartu_tertelan,informal,I3
+"permisi, atm makan kartu aku?",kartu_tertelan,informal,I2
+"permisi, atm makan kartu aku tolong ya",kartu_tertelan,informal,I2
+kartu debit ketelen atm gmn ngambilnya terima kasih,kartu_tertelan,informal,I0
+"kak, atm makan kartu aku mohon dibantu",kartu_tertelan,informal,I2
+"halo, kartu ATM ditelen mesin, hrs ke cabang ga mohon dibantu",kartu_tertelan,informal,I3
+"permisi, kartu debit ditelen mesin, hrs ke cabang ga",kartu_tertelan,informal,I3
+"kak, kartu nyangkut di atm min?",kartu_tertelan,informal,I1
+kartu debit ketelen atm gmn ngambilnya,kartu_tertelan,informal,I0
+Bagaimna mengambil kembali kart yagn tertelan ATM?,kartu_tertelan,typo,F1
+Prosedur penggantain kartu yag tertelan mesin ATM?,kartu_tertelan,typo,F3
+kartu kredit keteeln atm gmn ngambilnya,kartu_tertelan,typo,I0
+atm makan kartu aku,kartu_tertelan,typo,I2
+Bagaimana emngambil kembal kartu ynag tertelan ATM,kartu_tertelan,typo,F1
+"kartu ATM ditelen mesin, hrs ke cabang ga",kartu_tertelan,typo,I3
+atm makan kartu aku,kartu_tertelan,typo,I2
+kartu ATM ektelen atm gmn ngambilnya,kartu_tertelan,typo,I0
+"kartu ATM diteeln esin, hrs ke cabang ga",kartu_tertelan,typo,I3
+Bagaimnaa mengambil kembali kartu yang tertelan ATM?,kartu_tertelan,typo,F1
+"Mesn ATM menahan kartu debit sya, mohon bantuan.",kartu_tertelan,typo,F2
+Prosedur penggantian kartu yang tertelan mesin ATM?,kartu_tertelan,typo,F3
+kart nyangkut di atm min,kartu_tertelan,typo,I1
+"karut kredit syaa tertelan di mesin ATM, apa yang harus asya lakukan?",kartu_tertelan,typo,F0
+"kartu debit ditelen mein, hrs ke cabang ga",kartu_tertelan,typo,I3
+Prosedur penggantian kartu yagn tertelan mesin ATM?,kartu_tertelan,typo,F3
+"kartu ATM saya tertelan di mesin ATM, apa yang harus saay laukkan?",kartu_tertelan,typo,F0
+kart kredit ektelen atm gmn ngambilnya,kartu_tertelan,typo,I0
+kartu nyangkut di atm min,kartu_tertelan,typo,I1
+"Mesin ATM menahn krtu rkedit say,a omhon bantuan.",kartu_tertelan,typo,F2
+"kak, Bagaimana syarat dan ketentuan promo cicilan 0%??",promo,formal,F3
+Promo apa saja yang berlaku untuk nasabah tabungan ND Simpel??,promo,formal,F2
+Apakah ada promo terbaru untuk pengguna kartu debit? ya,promo,formal,F0
+"permisi, Apakah ada promo terbaru untuk pengguna kartu kredit? mohon dibantu",promo,formal,F0
+"min, Bagaimana syarat dan ketentuan promo cicilan 0%? ya",promo,formal,F3
+"selamat siang, Promo apa saja yang berlaku untuk nasabah deposito ND? ya",promo,formal,F2
+Promo apa saja yang berlaku untuk nasabah deposito ND?,promo,formal,F2
+"selamat siang, Mohon informasi program cashback bulan ini. mohon dibantu",promo,formal,F1
+"selamat siang, Mohon informasi program cashback bulan ini.?",promo,formal,F1
+"kak, Bagaimana syarat dan ketentuan promo cicilan 0%? terima kasih",promo,formal,F3
+"kak, Bagaimana syarat dan ketentuan promo cicilan 0%?",promo,formal,F3
+"selamat siang, Mohon informasi program cashback bulan ini.?",promo,formal,F1
+"selamat siang, Mohon informasi program cashback bulan ini. terima kasih",promo,formal,F1
+"min, Promo apa saja yang berlaku untuk nasabah tabungan ND Plus? tolong ya",promo,formal,F2
+"selamat siang, Promo apa saja yang berlaku untuk nasabah deposito ND?",promo,formal,F2
+"min, Bagaimana syarat dan ketentuan promo cicilan 0%? terima kasih",promo,formal,F3
+"permisi, Bagaimana syarat dan ketentuan promo cicilan 0%?",promo,formal,F3
+"selamat siang, Promo apa saja yang berlaku untuk nasabah deposito ND? terima kasih",promo,formal,F2
+"halo, Apakah ada promo terbaru untuk pengguna kartu debit?",promo,formal,F0
+"selamat siang, Promo apa saja yang berlaku untuk nasabah deposito ND? mohon dibantu",promo,formal,F2
+Mohon informasi program cashback bulan ini.,promo,formal,F1
+"halo, Mohon informasi program cashback bulan ini.",promo,formal,F1
+"min, Promo apa saja yang berlaku untuk nasabah tabungan ND Simpel? tolong ya",promo,formal,F2
+"kak, Mohon informasi program cashback bulan ini. ya",promo,formal,F1
+Bagaimana syarat dan ketentuan promo cicilan 0%? mohon dibantu,promo,formal,F3
+"selamat siang, Apakah ada promo terbaru untuk pengguna kartu kredit??",promo,formal,F0
+Bagaimana syarat dan ketentuan promo cicilan 0%? ya,promo,formal,F3
+"permisi, Bagaimana syarat dan ketentuan promo cicilan 0%??",promo,formal,F3
+"kak, Apakah ada promo terbaru untuk pengguna kartu kredit? terima kasih",promo,formal,F0
+"halo, Apakah ada promo terbaru untuk pengguna kartu kredit? terima kasih",promo,formal,F0
+Mohon informasi program cashback bulan ini. tolong ya,promo,formal,F1
+"min, Bagaimana syarat dan ketentuan promo cicilan 0%?",promo,formal,F3
+"permisi, Mohon informasi program cashback bulan ini.",promo,formal,F1
+Promo apa saja yang berlaku untuk nasabah deposito ND?,promo,formal,F2
+"halo, Bagaimana syarat dan ketentuan promo cicilan 0%? tolong ya",promo,formal,F3
+"min, Mohon informasi program cashback bulan ini.",promo,formal,F1
+"permisi, Bagaimana syarat dan ketentuan promo cicilan 0%? mohon dibantu",promo,formal,F3
+Mohon informasi program cashback bulan ini. terima kasih,promo,formal,F1
+Apakah ada promo terbaru untuk pengguna kartu kredit? terima kasih,promo,formal,F0
+Promo apa saja yang berlaku untuk nasabah tabungan ND Plus??,promo,formal,F2
+"min, ada promo kartu ATM ga skrg mohon dibantu",promo,informal,I0
+"selamat siang, info diskon pake kartu debit dong ya",promo,informal,I3
+cashback bulan ini apa aja ya,promo,informal,I1
+ada promo kartu kredit ga skrg mohon dibantu,promo,informal,I0
+"min, cashback bulan ini apa aja?",promo,informal,I1
+"halo, ada promo kartu ATM ga skrg terima kasih",promo,informal,I0
+"kak, cashback bulan ini apa aja mohon dibantu",promo,informal,I1
+"selamat siang, promo cicilan 0 persen msh ada?",promo,informal,I2
+"permisi, ada promo kartu kredit ga skrg",promo,informal,I0
+promo cicilan 0 persen msh ada? ya,promo,informal,I2
+promo cicilan 0 persen msh ada?,promo,informal,I2
+"kak, info diskon pake kartu ATM dong terima kasih",promo,informal,I3
+ada promo kartu ATM ga skrg,promo,informal,I0
+"selamat siang, info diskon pake kartu kredit dong tolong ya",promo,informal,I3
+ada promo kartu debit ga skrg mohon dibantu,promo,informal,I0
+ada promo kartu debit ga skrg terima kasih,promo,informal,I0
+"permisi, info diskon pake kartu kredit dong terima kasih",promo,informal,I3
+"halo, promo cicilan 0 persen msh ada? mohon dibantu",promo,informal,I2
+"min, promo cicilan 0 persen msh ada? tolong ya",promo,informal,I2
+"selamat siang, ada promo kartu ATM ga skrg terima kasih",promo,informal,I0
+"kak, info diskon pake kartu debit dong tolong ya",promo,informal,I3
+"permisi, cashback bulan ini apa aja tolong ya",promo,informal,I1
+"selamat siang, promo cicilan 0 persen msh ada?",promo,informal,I2
+"kak, cashback bulan ini apa aja?",promo,informal,I1
+"min, cashback bulan ini apa aja?",promo,informal,I1
+"permisi, cashback bulan ini apa aja",promo,informal,I1
+promo cicilan 0 persen msh ada?,promo,informal,I2
+"halo, cashback bulan ini apa aja ya",promo,informal,I1
+"permisi, promo cicilan 0 persen msh ada??",promo,informal,I2
+promo cicilan 0 persen msh ada?,promo,informal,I2
+"min, ada promo kartu kredit ga skrg mohon dibantu",promo,informal,I0
+"selamat siang, cashback bulan ini apa aja",promo,informal,I1
+promo cicilan 0 persen msh ada? mohon dibantu,promo,informal,I2
+"kak, info diskon pake kartu kredit dong ya",promo,informal,I3
+"permisi, info diskon pake kartu ATM dong",promo,informal,I3
+cashback bulan ini apa aja tolong ya,promo,informal,I1
+"kak, cashback bulan ini apa aja",promo,informal,I1
+"permisi, cashback bulan ini apa aja terima kasih",promo,informal,I1
+info diskon pake kartu ATM dong mohon dibantu,promo,informal,I3
+"kak, info diskon pake kartu ATM dong?",promo,informal,I3
+Apakah ada promo terbaru untuk pengguna karu kredit?,promo,typo,F0
+Apakah ada promo terbaru untuk pengguna kart debit?,promo,typo,F0
+info diskn pake kartu kreidt dong,promo,typo,I3
+Apakah ada promo tebaru untuk pengguna kartu debit?,promo,typo,F0
+Mohon informasi program cashback bulan ini.,promo,typo,F1
+Pomo apa saja yang brelaku nutuk nasabah deposito ND?,promo,typo,F2
+ifo diskon pae karu ATM dong,promo,typo,I3
+Apaakh ada promo terbaru untu pengguna kartu kredit?,promo,typo,F0
+Bagaiana yarat dan ketentuan promo cicilan 0%?,promo,typo,F3
+promo cicilan 0 persen msh ada?,promo,typo,I2
+cashback bulan ini apa aja,promo,typo,I1
+Moohn informasi program csahback bulan ni.,promo,typo,F1
+info diskon pake kartu kredit dong,promo,typo,I3
+cashback bulan ini apa aja,promo,typo,I1
+agaimana syarat dan ketentuan proom cicilan 0%?,promo,typo,F3
+Bagaimana syarat dan ketentuan promo cicilan 0%?,promo,typo,F3
+cashback bulan ini apa aja,promo,typo,I1
+nifo diskon pake kartu ATM dong,promo,typo,I3
+promo cicilan 0 persen msh ada?,promo,typo,I2
+cashback bulan ini apa aja,promo,typo,I1
+Kapan jam operasional layanan nasabah melalui telepon??,jam_operasional,formal,F3
+"kak, Apakah cabang buka pada hari libur nasional?",jam_operasional,formal,F2
+Kapan jam operasional layanan nasabah melalui telepon?,jam_operasional,formal,F3
+Apakah cabang buka pada hari libur nasional? ya,jam_operasional,formal,F2
+Mohon informasi jam layanan kantor cabang Bank ND. ya,jam_operasional,formal,F1
+"selamat siang, Kapan jam operasional layanan nasabah melalui telepon? tolong ya",jam_operasional,formal,F3
+"min, Apakah cabang buka pada hari libur nasional? ya",jam_operasional,formal,F2
+Mohon informasi jam layanan kantor cabang Bank ND. tolong ya,jam_operasional,formal,F1
+Jam berapa kantor cabang beroperasi pada hari Sabtu? ya,jam_operasional,formal,F0
+"halo, Jam berapa kantor cabang beroperasi pada hari Sabtu? mohon dibantu",jam_operasional,formal,F0
+Apakah cabang buka pada hari libur nasional?,jam_operasional,formal,F2
+Apakah cabang buka pada hari libur nasional? mohon dibantu,jam_operasional,formal,F2
+"min, Apakah cabang buka pada hari libur nasional? terima kasih",jam_operasional,formal,F2
+Mohon informasi jam layanan kantor cabang Bank ND. mohon dibantu,jam_operasional,formal,F1
+Jam berapa kantor cabang beroperasi pada hari Sabtu? terima kasih,jam_operasional,formal,F0
+Apakah cabang buka pada hari libur nasional?,jam_operasional,formal,F2
+Mohon informasi jam layanan kantor cabang Bank ND. mohon dibantu,jam_operasional,formal,F1
+Kapan jam operasional layanan nasabah melalui telepon??,jam_operasional,formal,F3
+Jam berapa kantor cabang beroperasi pada hari Sabtu? tolong ya,jam_operasional,formal,F0
+Kapan jam operasional layanan nasabah melalui telepon??,jam_operasional,formal,F3
+"selamat siang, Kapan jam operasional layanan nasabah melalui telepon? ya",jam_operasional,formal,F3
+"kak, Mohon informasi jam layanan kantor cabang Bank ND. ya",jam_operasional,formal,F1
+"selamat siang, Kapan jam operasional layanan nasabah melalui telepon? tolong ya",jam_operasional,formal,F3
+"permisi, Jam berapa kantor cabang beroperasi pada hari Sabtu??",jam_operasional,formal,F0
+"permisi, Kapan jam operasional layanan nasabah melalui telepon? ya",jam_operasional,formal,F3
+"halo, Apakah cabang buka pada hari libur nasional??",jam_operasional,formal,F2
+"min, Apakah cabang buka pada hari libur nasional?",jam_operasional,formal,F2
+"permisi, Jam berapa kantor cabang beroperasi pada hari Sabtu? tolong ya",jam_operasional,formal,F0
+"halo, Mohon informasi jam layanan kantor cabang Bank ND.",jam_operasional,formal,F1
+"permisi, Jam berapa kantor cabang beroperasi pada hari Sabtu? mohon dibantu",jam_operasional,formal,F0
+"min, Jam berapa kantor cabang beroperasi pada hari Sabtu? tolong ya",jam_operasional,formal,F0
+Kapan jam operasional layanan nasabah melalui telepon?,jam_operasional,formal,F3
+"permisi, Kapan jam operasional layanan nasabah melalui telepon? ya",jam_operasional,formal,F3
+"min, Kapan jam operasional layanan nasabah melalui telepon? mohon dibantu",jam_operasional,formal,F3
+Mohon informasi jam layanan kantor cabang Bank ND.?,jam_operasional,formal,F1
+Kapan jam operasional layanan nasabah melalui telepon? terima kasih,jam_operasional,formal,F3
+"min, Jam berapa kantor cabang beroperasi pada hari Sabtu? tolong ya",jam_operasional,formal,F0
+"selamat siang, Jam berapa kantor cabang beroperasi pada hari Sabtu? ya",jam_operasional,formal,F0
+"halo, Kapan jam operasional layanan nasabah melalui telepon?",jam_operasional,formal,F3
+Jam berapa kantor cabang beroperasi pada hari Sabtu? ya,jam_operasional,formal,F0
+"min, cabang buka jam brp tolong ya",jam_operasional,informal,I0
+"permisi, tgl merah cabang tutup?",jam_operasional,informal,I2
+"kak, sabtu cabang buka ga ya",jam_operasional,informal,I1
+"permisi, tgl merah cabang tutup? mohon dibantu",jam_operasional,informal,I2
+"selamat siang, cabang buka jam brp ya",jam_operasional,informal,I0
+tgl merah cabang tutup?,jam_operasional,informal,I2
+tgl merah cabang tutup? tolong ya,jam_operasional,informal,I2
+"kak, call center 24 jam ga sih tolong ya",jam_operasional,informal,I3
+"permisi, call center 24 jam ga sih",jam_operasional,informal,I3
+call center 24 jam ga sih ya,jam_operasional,informal,I3
+"min, tgl merah cabang tutup? ya",jam_operasional,informal,I2
+sabtu cabang buka ga,jam_operasional,informal,I1
+"kak, sabtu cabang buka ga",jam_operasional,informal,I1
+cabang buka jam brp ya,jam_operasional,informal,I0
+"selamat siang, call center 24 jam ga sih tolong ya",jam_operasional,informal,I3
+"permisi, call center 24 jam ga sih tolong ya",jam_operasional,informal,I3
+"selamat siang, cabang buka jam brp?",jam_operasional,informal,I0
+"permisi, tgl merah cabang tutup?",jam_operasional,informal,I2
+"selamat siang, cabang buka jam brp",jam_operasional,informal,I0
+"kak, call center 24 jam ga sih?",jam_operasional,informal,I3
+"permisi, tgl merah cabang tutup? mohon dibantu",jam_operasional,informal,I2
+cabang buka jam brp?,jam_operasional,informal,I0
+"kak, cabang buka jam brp terima kasih",jam_operasional,informal,I0
+"halo, cabang buka jam brp tolong ya",jam_operasional,informal,I0
+"selamat siang, call center 24 jam ga sih terima kasih",jam_operasional,informal,I3
+"halo, tgl merah cabang tutup? mohon dibantu",jam_operasional,informal,I2
+"kak, tgl merah cabang tutup??",jam_operasional,informal,I2
+"selamat siang, call center 24 jam ga sih?",jam_operasional,informal,I3
+"min, tgl merah cabang tutup? terima kasih",jam_operasional,informal,I2
+call center 24 jam ga sih ya,jam_operasional,informal,I3
+"halo, tgl merah cabang tutup? terima kasih",jam_operasional,informal,I2
+tgl merah cabang tutup?,jam_operasional,informal,I2
+"kak, sabtu cabang buka ga terima kasih",jam_operasional,informal,I1
+"permisi, sabtu cabang buka ga terima kasih",jam_operasional,informal,I1
+cabang buka jam brp ya,jam_operasional,informal,I0
+"min, call center 24 jam ga sih tolong ya",jam_operasional,informal,I3
+sabtu cabang buka ga,jam_operasional,informal,I1
+"min, tgl merah cabang tutup? tolong ya",jam_operasional,informal,I2
+"permisi, call center 24 jam ga sih ya",jam_operasional,informal,I3
+"permisi, sabtu cabang buka ga tolong ya",jam_operasional,informal,I1
+cabng buka jam brp,jam_operasional,typo,I0
+Jam berapa kantor cabang beroperasi pada hari Sabtu?,jam_operasional,typo,F0
+tgl merah cabang tutup?,jam_operasional,typo,I2
+Apakah cabang uka pada hari libur nasional?,jam_operasional,typo,F2
+cabang bka jam brp,jam_operasional,typo,I0
+Mohon informasi jam layanan akntor cabang Bank ND.,jam_operasional,typo,F1
+Mohon informasi jam layanan kantor cabang Bank ND.,jam_operasional,typo,F1
+tgl merah cabang tutup?,jam_operasional,typo,I2
+Kapan jam operasional layanan nasabah mellui telepon?,jam_operasional,typo,F3
+Mohon informasi jam layanan akntor cabang Bank ND.,jam_operasional,typo,F1
+sabtu cabang buka ga,jam_operasional,typo,I1
+Mohon informasi jam layaann kantor cabang Bank ND.,jam_operasional,typo,F1
+Mohn informasi jam layaann kanor cabang Bank ND.,jam_operasional,typo,F1
+Mohon informasi jam alyanan kantro cabnag Bak ND.,jam_operasional,typo,F1
+all center 24 jam ga sih,jam_operasional,typo,I3
+Apakah cbang buka ada hari libur asional?,jam_operasional,typo,F2
+cabagn uka jam brp,jam_operasional,typo,I0
+Kapan jam operasional layanan nasabha melalui telepo?n,jam_operasional,typo,F3
+Kapan jam operasoinal laaynan nasabah melalui telepon?,jam_operasional,typo,F3
+Jam berapa kanor abang breoperasi pada hari Sabtu?,jam_operasional,typo,F0
+"kak, Langkah registrasi mobile banking bagi nasabah baru??",aktivasi_mobile,formal,F3
+"selamat siang, Kode aktivasi mobile banking tidak masuk, apa solusinya?",aktivasi_mobile,formal,F2
+"selamat siang, Bagaimana cara mengaktifkan aplikasi ND Mobile untuk pertama kali? mohon dibantu",aktivasi_mobile,formal,F0
+"kak, Bagaimana cara mengaktifkan aplikasi ND Mobile untuk pertama kali?",aktivasi_mobile,formal,F0
+"Saya mengganti ponsel, bagaimana memindahkan akun mobile banking? mohon dibantu",aktivasi_mobile,formal,F1
+"min, Kode aktivasi mobile banking tidak masuk, apa solusinya? tolong ya",aktivasi_mobile,formal,F2
+"halo, Saya mengganti ponsel, bagaimana memindahkan akun mobile banking? ya",aktivasi_mobile,formal,F1
+"kak, Saya mengganti ponsel, bagaimana memindahkan akun mobile banking?",aktivasi_mobile,formal,F1
+Bagaimana cara mengaktifkan aplikasi ND Mobile untuk pertama kali?,aktivasi_mobile,formal,F0
+"halo, Langkah registrasi aplikasi ND Mobile bagi nasabah baru?",aktivasi_mobile,formal,F3
+"kak, Bagaimana cara mengaktifkan mobile banking untuk pertama kali?",aktivasi_mobile,formal,F0
+"permisi, Bagaimana cara mengaktifkan mobile banking untuk pertama kali?",aktivasi_mobile,formal,F0
+"selamat siang, Langkah registrasi aplikasi ND Mobile bagi nasabah baru?",aktivasi_mobile,formal,F3
+"Kode aktivasi mobile banking tidak masuk, apa solusinya?",aktivasi_mobile,formal,F2
+"kak, Saya mengganti ponsel, bagaimana memindahkan akun aplikasi ND Mobile?",aktivasi_mobile,formal,F1
+"permisi, Bagaimana cara mengaktifkan mobile banking untuk pertama kali? tolong ya",aktivasi_mobile,formal,F0
+"Saya mengganti ponsel, bagaimana memindahkan akun mobile banking? tolong ya",aktivasi_mobile,formal,F1
+"Kode aktivasi mobile banking tidak masuk, apa solusinya??",aktivasi_mobile,formal,F2
+"halo, Kode aktivasi mobile banking tidak masuk, apa solusinya?",aktivasi_mobile,formal,F2
+"halo, Bagaimana cara mengaktifkan aplikasi ND Mobile untuk pertama kali? tolong ya",aktivasi_mobile,formal,F0
+Langkah registrasi aplikasi ND Mobile bagi nasabah baru? mohon dibantu,aktivasi_mobile,formal,F3
+"min, Saya mengganti ponsel, bagaimana memindahkan akun mobile banking? mohon dibantu",aktivasi_mobile,formal,F1
+"Saya mengganti ponsel, bagaimana memindahkan akun aplikasi ND Mobile? ya",aktivasi_mobile,formal,F1
+"selamat siang, Saya mengganti ponsel, bagaimana memindahkan akun aplikasi ND Mobile?",aktivasi_mobile,formal,F1
+"kak, Langkah registrasi aplikasi ND Mobile bagi nasabah baru? tolong ya",aktivasi_mobile,formal,F3
+"selamat siang, Saya mengganti ponsel, bagaimana memindahkan akun mobile banking? tolong ya",aktivasi_mobile,formal,F1
+Bagaimana cara mengaktifkan internet banking untuk pertama kali?,aktivasi_mobile,formal,F0
+"selamat siang, Langkah registrasi internet banking bagi nasabah baru? ya",aktivasi_mobile,formal,F3
+"permisi, Bagaimana cara mengaktifkan mobile banking untuk pertama kali? mohon dibantu",aktivasi_mobile,formal,F0
+"kak, Bagaimana cara mengaktifkan mobile banking untuk pertama kali?",aktivasi_mobile,formal,F0
+"halo, Kode aktivasi mobile banking tidak masuk, apa solusinya?",aktivasi_mobile,formal,F2
+"kak, Langkah registrasi internet banking bagi nasabah baru? tolong ya",aktivasi_mobile,formal,F3
+"permisi, Bagaimana cara mengaktifkan internet banking untuk pertama kali? tolong ya",aktivasi_mobile,formal,F0
+"min, Saya mengganti ponsel, bagaimana memindahkan akun aplikasi ND Mobile??",aktivasi_mobile,formal,F1
+"min, Bagaimana cara mengaktifkan aplikasi ND Mobile untuk pertama kali??",aktivasi_mobile,formal,F0
+"selamat siang, Kode aktivasi aplikasi ND Mobile tidak masuk, apa solusinya? ya",aktivasi_mobile,formal,F2
+"kak, Kode aktivasi internet banking tidak masuk, apa solusinya? ya",aktivasi_mobile,formal,F2
+"min, Saya mengganti ponsel, bagaimana memindahkan akun internet banking? terima kasih",aktivasi_mobile,formal,F1
+"selamat siang, Bagaimana cara mengaktifkan mobile banking untuk pertama kali?",aktivasi_mobile,formal,F0
+"halo, Langkah registrasi mobile banking bagi nasabah baru? terima kasih",aktivasi_mobile,formal,F3
+otp aktivasi internet banking ga masuk2,aktivasi_mobile,informal,I2
+"ganti hp, internet banking hrs daftar ulang?",aktivasi_mobile,informal,I1
+"kak, daftar mobile banking pertama kali gmn ya",aktivasi_mobile,informal,I3
+"halo, ganti hp, internet banking hrs daftar ulang??",aktivasi_mobile,informal,I1
+"halo, daftar aplikasi ND Mobile pertama kali gmn terima kasih",aktivasi_mobile,informal,I3
+"permisi, daftar mobile banking pertama kali gmn tolong ya",aktivasi_mobile,informal,I3
+"permisi, otp aktivasi internet banking ga masuk2?",aktivasi_mobile,informal,I2
+cara aktivasi mobile banking gmn tolong ya,aktivasi_mobile,informal,I0
+"halo, ganti hp, mobile banking hrs daftar ulang? terima kasih",aktivasi_mobile,informal,I1
+"kak, cara aktivasi mobile banking gmn ya",aktivasi_mobile,informal,I0
+"selamat siang, ganti hp, aplikasi ND Mobile hrs daftar ulang? tolong ya",aktivasi_mobile,informal,I1
+"permisi, ganti hp, aplikasi ND Mobile hrs daftar ulang??",aktivasi_mobile,informal,I1
+"halo, cara aktivasi mobile banking gmn ya",aktivasi_mobile,informal,I0
+"min, ganti hp, aplikasi ND Mobile hrs daftar ulang? tolong ya",aktivasi_mobile,informal,I1
+"kak, otp aktivasi aplikasi ND Mobile ga masuk2 mohon dibantu",aktivasi_mobile,informal,I2
+"permisi, daftar mobile banking pertama kali gmn ya",aktivasi_mobile,informal,I3
+otp aktivasi aplikasi ND Mobile ga masuk2 terima kasih,aktivasi_mobile,informal,I2
+"min, otp aktivasi aplikasi ND Mobile ga masuk2 terima kasih",aktivasi_mobile,informal,I2
+daftar internet banking pertama kali gmn mohon dibantu,aktivasi_mobile,informal,I3
+otp aktivasi internet banking ga masuk2?,aktivasi_mobile,informal,I2
+"ganti hp, mobile banking hrs daftar ulang? terima kasih",aktivasi_mobile,informal,I1
+"permisi, ganti hp, mobile banking hrs daftar ulang?",aktivasi_mobile,informal,I1
+"kak, cara aktivasi mobile banking gmn terima kasih",aktivasi_mobile,informal,I0
+"selamat siang, daftar aplikasi ND Mobile pertama kali gmn",aktivasi_mobile,informal,I3
+"permisi, cara aktivasi aplikasi ND Mobile gmn terima kasih",aktivasi_mobile,informal,I0
+"ganti hp, internet banking hrs daftar ulang? terima kasih",aktivasi_mobile,informal,I1
+"permisi, otp aktivasi internet banking ga masuk2",aktivasi_mobile,informal,I2
+"halo, daftar internet banking pertama kali gmn tolong ya",aktivasi_mobile,informal,I3
+cara aktivasi mobile banking gmn terima kasih,aktivasi_mobile,informal,I0
+"permisi, cara aktivasi aplikasi ND Mobile gmn terima kasih",aktivasi_mobile,informal,I0
+"halo, cara aktivasi internet banking gmn",aktivasi_mobile,informal,I0
+"min, ganti hp, mobile banking hrs daftar ulang?",aktivasi_mobile,informal,I1
+"kak, daftar internet banking pertama kali gmn tolong ya",aktivasi_mobile,informal,I3
+"permisi, ganti hp, internet banking hrs daftar ulang? mohon dibantu",aktivasi_mobile,informal,I1
+"kak, cara aktivasi mobile banking gmn?",aktivasi_mobile,informal,I0
+"halo, daftar mobile banking pertama kali gmn terima kasih",aktivasi_mobile,informal,I3
+"halo, otp aktivasi internet banking ga masuk2",aktivasi_mobile,informal,I2
+"kak, ganti hp, aplikasi ND Mobile hrs daftar ulang? ya",aktivasi_mobile,informal,I1
+"halo, daftar aplikasi ND Mobile pertama kali gmn?",aktivasi_mobile,informal,I3
+daftar mobile banking pertama kali gmn,aktivasi_mobile,informal,I3
+Langkah registras internet baning bagi nasabah bar?u,aktivasi_mobile,typo,F3
+"Kode aktivasi aplikasi ND Mobile tidak masuk, apa solusinya?",aktivasi_mobile,typo,F2
+"Kode aktivasi internet banking tidak masuk, apa solusinya?",aktivasi_mobile,typo,F2
+"Saya mengganti ponsel, bagaimana memindahkan akun mobile banking?",aktivasi_mobile,typo,F1
+"gati hp, interet banking hrs daftar ulng?",aktivasi_mobile,typo,I1
+otp aktivasi mobile banking ga amsuk2,aktivasi_mobile,typo,I2
+"Kode aktivasi aplikasi ND Mobile tida masuk, apa soluisnya?",aktivasi_mobile,typo,F2
+"ganti hp, apliaksi ND Mobiel hrs daftar ulang?",aktivasi_mobile,typo,I1
+"Sya mengganti ponsel, bagaimana memindahkan akun mobile banking?",aktivasi_mobile,typo,F1
+"anti hp, aplikasi ND Mboile hrs daftar ulang?",aktivasi_mobile,typo,I1
+"Saya mngganti ponse, bagaimana mmindahkan akun apliasi ND Mobile?",aktivasi_mobile,typo,F1
+"Saya menggnati pnsel, bagaimana memindahkan akun internet banknig?",aktivasi_mobile,typo,F1
+Langah registrasi mobile banking bagi nasaabh aru?,aktivasi_mobile,typo,F3
+Langkah registrasi aplikasi ND Moible bagi nasabah baru?,aktivasi_mobile,typo,F3
+otp aktivasi mobile banking ga masuk2,aktivasi_mobile,typo,I2
+"Saya mengganti ponsel, bagaimana memindahkan aukn mobile banking?",aktivasi_mobile,typo,F1
+Langkah registrsi internet banking bagi nasabah bar?,aktivasi_mobile,typo,F3
+otp aktivasi moible banking ga masuk2,aktivasi_mobile,typo,I2
+otp aktivasi aplikasi ND Mobile ga masuk2,aktivasi_mobile,typo,I2
+otp aktivasi internet banking ga mauk2,aktivasi_mobile,typo,I2
+"permisi, Berapa imbal hasil deposito ND per tahun?",suku_bunga,formal,F3
+"kak, Berapa suku bunga tabungan ND Simpel saat ini??",suku_bunga,formal,F0
+Berapa suku bunga deposito ND saat ini? terima kasih,suku_bunga,formal,F0
+"halo, Mohon informasi bunga deposito tenor 6 bulan. ya",suku_bunga,formal,F1
+"kak, Berapa suku bunga tabungan ND Plus saat ini?",suku_bunga,formal,F0
+"kak, Apakah bunga tabungan ND Plus dihitung harian atau bulanan? terima kasih",suku_bunga,formal,F2
+"min, Apakah bunga deposito ND dihitung harian atau bulanan? ya",suku_bunga,formal,F2
+"permisi, Berapa suku bunga tabungan ND Plus saat ini? terima kasih",suku_bunga,formal,F0
+"permisi, Berapa imbal hasil tabungan ND Simpel per tahun?",suku_bunga,formal,F3
+"kak, Apakah bunga tabungan ND Plus dihitung harian atau bulanan?",suku_bunga,formal,F2
+"kak, Apakah bunga tabungan ND Plus dihitung harian atau bulanan? mohon dibantu",suku_bunga,formal,F2
+"kak, Berapa imbal hasil deposito ND per tahun? mohon dibantu",suku_bunga,formal,F3
+"permisi, Berapa imbal hasil tabungan ND Simpel per tahun?",suku_bunga,formal,F3
+"halo, Berapa imbal hasil deposito ND per tahun? mohon dibantu",suku_bunga,formal,F3
+"min, Apakah bunga tabungan ND Plus dihitung harian atau bulanan?",suku_bunga,formal,F2
+Berapa suku bunga tabungan ND Plus saat ini? mohon dibantu,suku_bunga,formal,F0
+"min, Berapa suku bunga tabungan ND Plus saat ini?",suku_bunga,formal,F0
+"halo, Berapa imbal hasil tabungan ND Plus per tahun?",suku_bunga,formal,F3
+Mohon informasi bunga deposito tenor 6 bulan. mohon dibantu,suku_bunga,formal,F1
+"kak, Berapa suku bunga tabungan ND Plus saat ini? terima kasih",suku_bunga,formal,F0
+Mohon informasi bunga deposito tenor 6 bulan. tolong ya,suku_bunga,formal,F1
+"selamat siang, Berapa imbal hasil tabungan ND Plus per tahun?",suku_bunga,formal,F3
+"selamat siang, Berapa imbal hasil tabungan ND Plus per tahun? mohon dibantu",suku_bunga,formal,F3
+"halo, Berapa imbal hasil tabungan ND Simpel per tahun?",suku_bunga,formal,F3
+"halo, Mohon informasi bunga deposito tenor 6 bulan. terima kasih",suku_bunga,formal,F1
+"selamat siang, Mohon informasi bunga deposito tenor 6 bulan.",suku_bunga,formal,F1
+"kak, Berapa imbal hasil deposito ND per tahun? terima kasih",suku_bunga,formal,F3
+Apakah bunga deposito ND dihitung harian atau bulanan? ya,suku_bunga,formal,F2
+"selamat siang, Mohon informasi bunga deposito tenor 6 bulan. ya",suku_bunga,formal,F1
+"selamat siang, Berapa suku bunga tabungan ND Plus saat ini? mohon dibantu",suku_bunga,formal,F0
+"permisi, Berapa imbal hasil tabungan ND Plus per tahun??",suku_bunga,formal,F3
+"selamat siang, Apakah bunga tabungan ND Plus dihitung harian atau bulanan? mohon dibantu",suku_bunga,formal,F2
+Apakah bunga tabungan ND Plus dihitung harian atau bulanan? mohon dibantu,suku_bunga,formal,F2
+"kak, Berapa imbal hasil tabungan ND Simpel per tahun??",suku_bunga,formal,F3
+"selamat siang, Mohon informasi bunga deposito tenor 6 bulan. ya",suku_bunga,formal,F1
+"halo, Berapa imbal hasil deposito ND per tahun? ya",suku_bunga,formal,F3
+"selamat siang, Berapa imbal hasil deposito ND per tahun? mohon dibantu",suku_bunga,formal,F3
+"halo, Mohon informasi bunga deposito tenor 6 bulan.",suku_bunga,formal,F1
+"min, Apakah bunga tabungan ND Plus dihitung harian atau bulanan? ya",suku_bunga,formal,F2
+"kak, Berapa suku bunga tabungan ND Plus saat ini? ya",suku_bunga,formal,F0
+"kak, bunga tabungan ND Plus itungannya gmn mohon dibantu",suku_bunga,informal,I2
+"permisi, deposito 6 bln bunganya brp",suku_bunga,informal,I1
+bunga tabungan ND Plus brp persen mohon dibantu,suku_bunga,informal,I0
+"permisi, tabungan ND Simpel untungnya brp setahun",suku_bunga,informal,I3
+bunga tabungan ND Plus itungannya gmn?,suku_bunga,informal,I2
+"kak, deposito 6 bln bunganya brp ya",suku_bunga,informal,I1
+bunga tabungan ND Plus brp persen terima kasih,suku_bunga,informal,I0
+"permisi, bunga deposito ND brp persen",suku_bunga,informal,I0
+"min, tabungan ND Simpel untungnya brp setahun",suku_bunga,informal,I3
+"selamat siang, bunga deposito ND brp persen terima kasih",suku_bunga,informal,I0
+deposito ND untungnya brp setahun ya,suku_bunga,informal,I3
+"halo, bunga deposito ND itungannya gmn ya",suku_bunga,informal,I2
+"permisi, deposito 6 bln bunganya brp",suku_bunga,informal,I1
+"halo, deposito 6 bln bunganya brp ya",suku_bunga,informal,I1
+"permisi, bunga tabungan ND Plus brp persen",suku_bunga,informal,I0
+"selamat siang, bunga tabungan ND Plus itungannya gmn",suku_bunga,informal,I2
+"min, bunga tabungan ND Plus itungannya gmn?",suku_bunga,informal,I2
+"min, bunga tabungan ND Simpel itungannya gmn mohon dibantu",suku_bunga,informal,I2
+"min, bunga deposito ND brp persen?",suku_bunga,informal,I0
+"halo, deposito 6 bln bunganya brp?",suku_bunga,informal,I1
+"min, bunga tabungan ND Simpel itungannya gmn ya",suku_bunga,informal,I2
+"min, deposito 6 bln bunganya brp tolong ya",suku_bunga,informal,I1
+"halo, bunga tabungan ND Simpel itungannya gmn",suku_bunga,informal,I2
+"permisi, deposito 6 bln bunganya brp tolong ya",suku_bunga,informal,I1
+"halo, bunga tabungan ND Plus brp persen?",suku_bunga,informal,I0
+"min, deposito ND untungnya brp setahun ya",suku_bunga,informal,I3
+"min, bunga deposito ND brp persen mohon dibantu",suku_bunga,informal,I0
+"halo, bunga deposito ND brp persen ya",suku_bunga,informal,I0
+"permisi, bunga tabungan ND Simpel itungannya gmn?",suku_bunga,informal,I2
+"kak, deposito 6 bln bunganya brp",suku_bunga,informal,I1
+tabungan ND Plus untungnya brp setahun mohon dibantu,suku_bunga,informal,I3
+bunga tabungan ND Simpel brp persen?,suku_bunga,informal,I0
+"min, deposito 6 bln bunganya brp ya",suku_bunga,informal,I1
+"permisi, bunga deposito ND itungannya gmn terima kasih",suku_bunga,informal,I2
+"kak, deposito 6 bln bunganya brp",suku_bunga,informal,I1
+"permisi, bunga tabungan ND Simpel brp persen tolong ya",suku_bunga,informal,I0
+deposito 6 bln bunganya brp mohon dibantu,suku_bunga,informal,I1
+deposito 6 bln bunganya brp?,suku_bunga,informal,I1
+deposito 6 bln bunganya brp mohon dibantu,suku_bunga,informal,I1
+bunga tabungan ND Plus itungannya gmn mohon dibantu,suku_bunga,informal,I2
+Mohon informasi bunga deposito tnor 6 bulan.,suku_bunga,typo,F1
+bunga deposito ND brp persen,suku_bunga,typo,I0
+Berapa imal hasli tabungan ND Simpel per thun?,suku_bunga,typo,F3
+depsoito 6 bln bunganya brp,suku_bunga,typo,I1
+Berapa suku bunga tabungan ND Plus saat ini,suku_bunga,typo,F0
+ubnga deposito ND brp persen,suku_bunga,typo,I0
+tabungan ND Simpel untungnya brp setahun,suku_bunga,typo,I3
+bunga tabungan ND Plus brp persen,suku_bunga,typo,I0
+Apakah bunag deosito ND dihtiung harian atau bulanan?,suku_bunga,typo,F2
+tabungan ND Plus unungnya brp setahu,suku_bunga,typo,I3
+bunga tabungan ND Simpel brp persen,suku_bunga,typo,I0
+Apakah bunga tabungan ND Simpel dihitung harian atau bulanan?,suku_bunga,typo,F2
+deposito 6 bln bunganya brp,suku_bunga,typo,I1
+Berapa suku bunga tabungan ND Simpel asat ini?,suku_bunga,typo,F0
+bung tabungan ND Simepl brp persen,suku_bunga,typo,I0
+Apakah bunga taubngan ND Plus dihitung harian atau bulanna?,suku_bunga,typo,F2
+Mohon informasi bunga deposito tenor 6 bulan.,suku_bunga,typo,F1
+Apakh bunga deposito ND dihitung harain atau bulanan?,suku_bunga,typo,F2
+Mohn informasi bunga deposito tenor 6 bulan.,suku_bunga,typo,F1
+Berapa suku bunga tabungan ND Simpel saat ini?,suku_bunga,typo,F0
+Saya ingin menyampaikan keluhan atas pelayanan yang sangat mengecewakan.,keluhan,formal,F0
+"min, Saya kecewa karena masalah saya belum diselesaikan sejak minggu lalu. tolong ya",keluhan,formal,F1
+"halo, Saya akan melaporkan masalah ini ke OJK jika tidak segera ditangani. ya",keluhan,formal,F2
+"selamat siang, Mohon tindak lanjut atas pengaduan saya yang belum direspons.",keluhan,formal,F3
+Saya kecewa karena masalah saya belum diselesaikan sejak minggu lalu. ya,keluhan,formal,F1
+"permisi, Saya ingin menyampaikan keluhan atas pelayanan yang sangat mengecewakan. tolong ya",keluhan,formal,F0
+Saya ingin menyampaikan keluhan atas pelayanan yang sangat mengecewakan. tolong ya,keluhan,formal,F0
+"min, Mohon tindak lanjut atas pengaduan saya yang belum direspons.?",keluhan,formal,F3
+"halo, Mohon tindak lanjut atas pengaduan saya yang belum direspons.?",keluhan,formal,F3
+"min, Mohon tindak lanjut atas pengaduan saya yang belum direspons.",keluhan,formal,F3
+Saya ingin menyampaikan keluhan atas pelayanan yang sangat mengecewakan.,keluhan,formal,F0
+Saya ingin menyampaikan keluhan atas pelayanan yang sangat mengecewakan.?,keluhan,formal,F0
+"permisi, Saya kecewa karena masalah saya belum diselesaikan sejak minggu lalu.",keluhan,formal,F1
+"min, Saya akan melaporkan masalah ini ke OJK jika tidak segera ditangani. tolong ya",keluhan,formal,F2
+Saya ingin menyampaikan keluhan atas pelayanan yang sangat mengecewakan.?,keluhan,formal,F0
+"permisi, Mohon tindak lanjut atas pengaduan saya yang belum direspons. mohon dibantu",keluhan,formal,F3
+Saya kecewa karena masalah saya belum diselesaikan sejak minggu lalu.,keluhan,formal,F1
+Saya akan melaporkan masalah ini ke OJK jika tidak segera ditangani. tolong ya,keluhan,formal,F2
+"min, Mohon tindak lanjut atas pengaduan saya yang belum direspons. mohon dibantu",keluhan,formal,F3
+Saya akan melaporkan masalah ini ke OJK jika tidak segera ditangani. mohon dibantu,keluhan,formal,F2
+Mohon tindak lanjut atas pengaduan saya yang belum direspons.,keluhan,formal,F3
+"selamat siang, Mohon tindak lanjut atas pengaduan saya yang belum direspons. terima kasih",keluhan,formal,F3
+"permisi, Mohon tindak lanjut atas pengaduan saya yang belum direspons.?",keluhan,formal,F3
+"permisi, Saya akan melaporkan masalah ini ke OJK jika tidak segera ditangani.",keluhan,formal,F2
+"kak, Saya akan melaporkan masalah ini ke OJK jika tidak segera ditangani. tolong ya",keluhan,formal,F2
+"selamat siang, Saya kecewa karena masalah saya belum diselesaikan sejak minggu lalu. terima kasih",keluhan,formal,F1
+Mohon tindak lanjut atas pengaduan saya yang belum direspons. tolong ya,keluhan,formal,F3
+"min, Mohon tindak lanjut atas pengaduan saya yang belum direspons. terima kasih",keluhan,formal,F3
+"min, Mohon tindak lanjut atas pengaduan saya yang belum direspons. terima kasih",keluhan,formal,F3
+"kak, Saya ingin menyampaikan keluhan atas pelayanan yang sangat mengecewakan.",keluhan,formal,F0
+"selamat siang, Saya kecewa karena masalah saya belum diselesaikan sejak minggu lalu. tolong ya",keluhan,formal,F1
+Saya akan melaporkan masalah ini ke OJK jika tidak segera ditangani.,keluhan,formal,F2
+"halo, Saya akan melaporkan masalah ini ke OJK jika tidak segera ditangani.",keluhan,formal,F2
+"min, Saya ingin menyampaikan keluhan atas pelayanan yang sangat mengecewakan.",keluhan,formal,F0
+Saya kecewa karena masalah saya belum diselesaikan sejak minggu lalu. terima kasih,keluhan,formal,F1
+"min, Saya akan melaporkan masalah ini ke OJK jika tidak segera ditangani. terima kasih",keluhan,formal,F2
+"min, Saya kecewa karena masalah saya belum diselesaikan sejak minggu lalu.?",keluhan,formal,F1
+"kak, Saya ingin menyampaikan keluhan atas pelayanan yang sangat mengecewakan. ya",keluhan,formal,F0
+Saya ingin menyampaikan keluhan atas pelayanan yang sangat mengecewakan. ya,keluhan,formal,F0
+"selamat siang, Saya ingin menyampaikan keluhan atas pelayanan yang sangat mengecewakan.",keluhan,formal,F0
+"halo, udh seminggu ga beres2, kecewa?",keluhan,informal,I1
+"min, komplen gw ga ditanggepin sama sekali ya",keluhan,informal,I3
+"parah bgt pelayanannya, mau komplain ya",keluhan,informal,I0
+"udh seminggu ga beres2, kecewa ya",keluhan,informal,I1
+"parah bgt pelayanannya, mau komplain mohon dibantu",keluhan,informal,I0
+"udh seminggu ga beres2, kecewa ya",keluhan,informal,I1
+"halo, komplen gw ga ditanggepin sama sekali",keluhan,informal,I3
+"min, komplen gw ga ditanggepin sama sekali tolong ya",keluhan,informal,I3
+"permisi, komplen gw ga ditanggepin sama sekali",keluhan,informal,I3
+komplen gw ga ditanggepin sama sekali,keluhan,informal,I3
+"halo, parah bgt pelayanannya, mau komplain tolong ya",keluhan,informal,I0
+"permisi, parah bgt pelayanannya, mau komplain",keluhan,informal,I0
+"kak, parah bgt pelayanannya, mau komplain terima kasih",keluhan,informal,I0
+"permisi, komplen gw ga ditanggepin sama sekali ya",keluhan,informal,I3
+"kak, gw laporin ke ojk nih klo ga diberesin",keluhan,informal,I2
+"selamat siang, gw laporin ke ojk nih klo ga diberesin tolong ya",keluhan,informal,I2
+"kak, komplen gw ga ditanggepin sama sekali ya",keluhan,informal,I3
+"kak, komplen gw ga ditanggepin sama sekali ya",keluhan,informal,I3
+"halo, udh seminggu ga beres2, kecewa terima kasih",keluhan,informal,I1
+"kak, komplen gw ga ditanggepin sama sekali mohon dibantu",keluhan,informal,I3
+gw laporin ke ojk nih klo ga diberesin terima kasih,keluhan,informal,I2
+"min, gw laporin ke ojk nih klo ga diberesin",keluhan,informal,I2
+gw laporin ke ojk nih klo ga diberesin mohon dibantu,keluhan,informal,I2
+"kak, parah bgt pelayanannya, mau komplain?",keluhan,informal,I0
+gw laporin ke ojk nih klo ga diberesin tolong ya,keluhan,informal,I2
+"selamat siang, gw laporin ke ojk nih klo ga diberesin terima kasih",keluhan,informal,I2
+"min, udh seminggu ga beres2, kecewa?",keluhan,informal,I1
+"halo, udh seminggu ga beres2, kecewa ya",keluhan,informal,I1
+"kak, udh seminggu ga beres2, kecewa",keluhan,informal,I1
+"halo, parah bgt pelayanannya, mau komplain ya",keluhan,informal,I0
+"permisi, gw laporin ke ojk nih klo ga diberesin tolong ya",keluhan,informal,I2
+komplen gw ga ditanggepin sama sekali,keluhan,informal,I3
+komplen gw ga ditanggepin sama sekali?,keluhan,informal,I3
+"selamat siang, komplen gw ga ditanggepin sama sekali ya",keluhan,informal,I3
+"selamat siang, gw laporin ke ojk nih klo ga diberesin tolong ya",keluhan,informal,I2
+"kak, komplen gw ga ditanggepin sama sekali mohon dibantu",keluhan,informal,I3
+"permisi, udh seminggu ga beres2, kecewa?",keluhan,informal,I1
+"kak, parah bgt pelayanannya, mau komplain",keluhan,informal,I0
+"selamat siang, udh seminggu ga beres2, kecewa ya",keluhan,informal,I1
+komplen gw ga ditanggepin sama sekali terima kasih,keluhan,informal,I3
+Saya ingin menyampaikan keluhan atas pelayaann yag sangat mengecewaka.n,keluhan,typo,F0
+komplen gw ga ditanggepin sama sekali,keluhan,typo,I3
+gw laporni ke ojk nih klo ga diberesin,keluhan,typo,I2
+gw laporn ke ojk nih klo ga diberesin,keluhan,typo,I2
+"parah bgt pelayanannya, mau komplain",keluhan,typo,I0
+Mhoon tindak lanjut atsa pengaduan saya yag belum irespons.,keluhan,typo,F3
+"udh seminggu ga eres2, kecewa",keluhan,typo,I1
+"parah bgt pelayanannya, mau komplin",keluhan,typo,I0
+Saya aan melaporkan masalah ini ke OJK jiak tidak segera ditangani.,keluhan,typo,F2
+gw laporin ke ojk nih klo ga diberesin,keluhan,typo,I2
+Saya kecewa karena masalh saya belum diselesakian sejak minggu lalu.,keluhan,typo,F1
+gw laporin ke ojk nih klo ga diberesin,keluhan,typo,I2
+"parah bgt pelayanannya, mau kompalin",keluhan,typo,I0
+Saya kecewa karena masalah saya beulm diselesaikan sejak minggu lalu.,keluhan,typo,F1
+komplen gw ga ditanggepin sma sekali,keluhan,typo,I3
+Saya ingin menyampaikan keluhan atas pelayanan yang sangat mengecewakan.,keluhan,typo,F0
+Saya kecwea karena masalah saay belum diselseaikan sejak minggu allu.,keluhan,typo,F1
+"paarh bgt pelayannanya, mau komplai",keluhan,typo,I0
+Mohon tindak lanjut atas pengaduan saya yang belum direspons.,keluhan,typo,F3
+Saa kecewa karena masalah saya belum diselesaikan seja minggu lalu.,keluhan,typo,F1
+"Rekening saya sepertinya dibobol, saldo berkurang tanpa transaksi.?",indikasi_fraud,formal,F3
+"min, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya. terima kasih",indikasi_fraud,formal,F0
+"kak, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya. terima kasih",indikasi_fraud,formal,F0
+"kak, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya. tolong ya",indikasi_fraud,formal,F0
+"halo, Rekening saya sepertinya dibobol, saldo berkurang tanpa transaksi. terima kasih",indikasi_fraud,formal,F3
+"selamat siang, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya.?",indikasi_fraud,formal,F0
+"Rekening saya sepertinya dibobol, saldo berkurang tanpa transaksi. terima kasih",indikasi_fraud,formal,F3
+Saya menerima tautan mencurigakan yang mengatasnamakan Bank ND.,indikasi_fraud,formal,F2
+"permisi, Rekening saya sepertinya dibobol, saldo berkurang tanpa transaksi. terima kasih",indikasi_fraud,formal,F3
+Saya menerima tautan mencurigakan yang mengatasnamakan Bank ND. terima kasih,indikasi_fraud,formal,F2
+"min, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya.",indikasi_fraud,formal,F0
+"min, Rekening saya sepertinya dibobol, saldo berkurang tanpa transaksi. mohon dibantu",indikasi_fraud,formal,F3
+Ada pihak yang mengaku petugas bank dan meminta kode OTP saya. terima kasih,indikasi_fraud,formal,F0
+"min, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya.",indikasi_fraud,formal,F0
+"selamat siang, Saya menerima tautan mencurigakan yang mengatasnamakan Bank ND.",indikasi_fraud,formal,F2
+"selamat siang, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya. tolong ya",indikasi_fraud,formal,F0
+"selamat siang, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya. ya",indikasi_fraud,formal,F0
+"permisi, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya. mohon dibantu",indikasi_fraud,formal,F0
+"halo, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya. tolong ya",indikasi_fraud,formal,F0
+"selamat siang, Saya menerima tautan mencurigakan yang mengatasnamakan Bank ND.",indikasi_fraud,formal,F2
+"selamat siang, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya.?",indikasi_fraud,formal,F0
+"halo, Saya menerima tautan mencurigakan yang mengatasnamakan Bank ND. mohon dibantu",indikasi_fraud,formal,F2
+"Rekening saya sepertinya dibobol, saldo berkurang tanpa transaksi.",indikasi_fraud,formal,F3
+"halo, Terdapat transaksi yang tidak saya lakukan di rekening saya.?",indikasi_fraud,formal,F1
+"halo, Saya menerima tautan mencurigakan yang mengatasnamakan Bank ND.",indikasi_fraud,formal,F2
+"halo, Rekening saya sepertinya dibobol, saldo berkurang tanpa transaksi. terima kasih",indikasi_fraud,formal,F3
+"selamat siang, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya.",indikasi_fraud,formal,F0
+Ada pihak yang mengaku petugas bank dan meminta kode OTP saya. tolong ya,indikasi_fraud,formal,F0
+Saya menerima tautan mencurigakan yang mengatasnamakan Bank ND. ya,indikasi_fraud,formal,F2
+"halo, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya.?",indikasi_fraud,formal,F0
+"selamat siang, Rekening saya sepertinya dibobol, saldo berkurang tanpa transaksi. mohon dibantu",indikasi_fraud,formal,F3
+"selamat siang, Saya menerima tautan mencurigakan yang mengatasnamakan Bank ND.",indikasi_fraud,formal,F2
+"permisi, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya.",indikasi_fraud,formal,F0
+"kak, Terdapat transaksi yang tidak saya lakukan di rekening saya.",indikasi_fraud,formal,F1
+"permisi, Terdapat transaksi yang tidak saya lakukan di rekening saya. tolong ya",indikasi_fraud,formal,F1
+"permisi, Terdapat transaksi yang tidak saya lakukan di rekening saya.",indikasi_fraud,formal,F1
+"halo, Ada pihak yang mengaku petugas bank dan meminta kode OTP saya.",indikasi_fraud,formal,F0
+"permisi, Saya menerima tautan mencurigakan yang mengatasnamakan Bank ND. ya",indikasi_fraud,formal,F2
+Saya menerima tautan mencurigakan yang mengatasnamakan Bank ND. terima kasih,indikasi_fraud,formal,F2
+Terdapat transaksi yang tidak saya lakukan di rekening saya. terima kasih,indikasi_fraud,formal,F1
+ada transaksi aneh bukan gw yg ngelakuin ya,indikasi_fraud,informal,I1
+dapet link aneh ngaku dr bank nd tolong ya,indikasi_fraud,informal,I2
+"halo, ada yg ngaku cs minta otp aku",indikasi_fraud,informal,I0
+"min, dapet link aneh ngaku dr bank nd mohon dibantu",indikasi_fraud,informal,I2
+"kak, saldo ilang sendiri kayaknya dibobol",indikasi_fraud,informal,I3
+ada transaksi aneh bukan gw yg ngelakuin terima kasih,indikasi_fraud,informal,I1
+"selamat siang, dapet link aneh ngaku dr bank nd",indikasi_fraud,informal,I2
+"min, ada transaksi aneh bukan gw yg ngelakuin terima kasih",indikasi_fraud,informal,I1
+ada transaksi aneh bukan gw yg ngelakuin ya,indikasi_fraud,informal,I1
+saldo ilang sendiri kayaknya dibobol ya,indikasi_fraud,informal,I3
+ada yg ngaku cs minta otp aku ya,indikasi_fraud,informal,I0
+"permisi, dapet link aneh ngaku dr bank nd terima kasih",indikasi_fraud,informal,I2
+"selamat siang, dapet link aneh ngaku dr bank nd tolong ya",indikasi_fraud,informal,I2
+"halo, saldo ilang sendiri kayaknya dibobol ya",indikasi_fraud,informal,I3
+ada yg ngaku cs minta otp aku ya,indikasi_fraud,informal,I0
+"permisi, ada transaksi aneh bukan gw yg ngelakuin tolong ya",indikasi_fraud,informal,I1
+"min, ada transaksi aneh bukan gw yg ngelakuin",indikasi_fraud,informal,I1
+"min, ada transaksi aneh bukan gw yg ngelakuin mohon dibantu",indikasi_fraud,informal,I1
+dapet link aneh ngaku dr bank nd mohon dibantu,indikasi_fraud,informal,I2
+"permisi, dapet link aneh ngaku dr bank nd tolong ya",indikasi_fraud,informal,I2
+"min, dapet link aneh ngaku dr bank nd tolong ya",indikasi_fraud,informal,I2
+ada yg ngaku cs minta otp aku?,indikasi_fraud,informal,I0
+"halo, ada yg ngaku cs minta otp aku mohon dibantu",indikasi_fraud,informal,I0
+"min, ada yg ngaku cs minta otp aku",indikasi_fraud,informal,I0
+"halo, ada yg ngaku cs minta otp aku terima kasih",indikasi_fraud,informal,I0
+"kak, ada transaksi aneh bukan gw yg ngelakuin?",indikasi_fraud,informal,I1
+dapet link aneh ngaku dr bank nd ya,indikasi_fraud,informal,I2
+dapet link aneh ngaku dr bank nd ya,indikasi_fraud,informal,I2
+"permisi, saldo ilang sendiri kayaknya dibobol tolong ya",indikasi_fraud,informal,I3
+"min, ada transaksi aneh bukan gw yg ngelakuin?",indikasi_fraud,informal,I1
+"permisi, ada transaksi aneh bukan gw yg ngelakuin ya",indikasi_fraud,informal,I1
+"kak, saldo ilang sendiri kayaknya dibobol terima kasih",indikasi_fraud,informal,I3
+"permisi, ada transaksi aneh bukan gw yg ngelakuin tolong ya",indikasi_fraud,informal,I1
+"min, saldo ilang sendiri kayaknya dibobol",indikasi_fraud,informal,I3
+"halo, ada transaksi aneh bukan gw yg ngelakuin ya",indikasi_fraud,informal,I1
+"halo, dapet link aneh ngaku dr bank nd?",indikasi_fraud,informal,I2
+"min, saldo ilang sendiri kayaknya dibobol terima kasih",indikasi_fraud,informal,I3
+"selamat siang, ada yg ngaku cs minta otp aku terima kasih",indikasi_fraud,informal,I0
+"permisi, saldo ilang sendiri kayaknya dibobol mohon dibantu",indikasi_fraud,informal,I3
+saldo ilang sendiri kayaknya dibobol mohon dibantu,indikasi_fraud,informal,I3
+slado ilan sendiri akyaknya dibobol,indikasi_fraud,typo,I3
+dapet link aneh ngaku dr bank nd,indikasi_fraud,typo,I2
+dapet link aeh nagku dr bank nd,indikasi_fraud,typo,I2
+Saya menerima tautan mencurigakan yng mengatasnamakan Bank ND.,indikasi_fraud,typo,F2
+"Rekening saya sepertinya dibobol, saldo berkurang tanpa transaksi.",indikasi_fraud,typo,F3
+ada yg ngaku cs minta otp aku,indikasi_fraud,typo,I0
+Terdapta tranasksi yang tdak saya lakukan di reekning aya.,indikasi_fraud,typo,F1
+ada transaksi aneh bukn gw yg ngelakuin,indikasi_fraud,typo,I1
+dpet link aneh ngaku dr bank nd,indikasi_fraud,typo,I2
+saldo liang sendiri akyaknya dibobol,indikasi_fraud,typo,I3
+dapet link aenh gnaku dr bank nd,indikasi_fraud,typo,I2
+Ada pihak yag mengaku petugas ban dan meminta kode OTP say.,indikasi_fraud,typo,F0
+Ada ihak yang mengaku pteugas ank dan meminta kode OTP saya.,indikasi_fraud,typo,F0
+daept link anh naku dr bak nd,indikasi_fraud,typo,I2
+ada transaksi aneh bukan gw yg ngelakuin,indikasi_fraud,typo,I1
+Saya menerima tautan mencurigakan yang megnatasnamakan Bank ND.,indikasi_fraud,typo,F2
+ada transaksi aneh bukan gw yg ngelakuin,indikasi_fraud,typo,I1
+Ada phiak yang mengaku petugas bak dan memnita okde OTP saya.,indikasi_fraud,typo,F0
+saldo ilang sendiri kayaknya dibobol,indikasi_fraud,typo,I3
+ada yg ngaku cs minta otp aku,indikasi_fraud,typo,I0
+"selamat siang, Mohon sambungkan saya dengan customer service.",minta_agen,formal,F1
+"kak, Tolong alihkan percakapan ini ke petugas.",minta_agen,formal,F3
+Mohon sambungkan saya dengan customer service.,minta_agen,formal,F1
+Saya ingin berbicara dengan petugas layanan nasabah.,minta_agen,formal,F0
+"permisi, Saya ingin berbicara dengan petugas layanan nasabah.",minta_agen,formal,F0
+Mohon sambungkan saya dengan customer service.,minta_agen,formal,F1
+"halo, Bisakah saya dilayani oleh staf manusia?",minta_agen,formal,F2
+"min, Bisakah saya dilayani oleh staf manusia? tolong ya",minta_agen,formal,F2
+Tolong alihkan percakapan ini ke petugas. mohon dibantu,minta_agen,formal,F3
+"min, Tolong alihkan percakapan ini ke petugas. ya",minta_agen,formal,F3
+"permisi, Tolong alihkan percakapan ini ke petugas. mohon dibantu",minta_agen,formal,F3
+"selamat siang, Mohon sambungkan saya dengan customer service. tolong ya",minta_agen,formal,F1
+"halo, Tolong alihkan percakapan ini ke petugas. mohon dibantu",minta_agen,formal,F3
+Tolong alihkan percakapan ini ke petugas. tolong ya,minta_agen,formal,F3
+Mohon sambungkan saya dengan customer service. ya,minta_agen,formal,F1
+"permisi, Bisakah saya dilayani oleh staf manusia??",minta_agen,formal,F2
+"permisi, Bisakah saya dilayani oleh staf manusia? mohon dibantu",minta_agen,formal,F2
+"permisi, Saya ingin berbicara dengan petugas layanan nasabah. mohon dibantu",minta_agen,formal,F0
+Mohon sambungkan saya dengan customer service. terima kasih,minta_agen,formal,F1
+"kak, Tolong alihkan percakapan ini ke petugas.",minta_agen,formal,F3
+"permisi, Tolong alihkan percakapan ini ke petugas. tolong ya",minta_agen,formal,F3
+"min, Saya ingin berbicara dengan petugas layanan nasabah.?",minta_agen,formal,F0
+"kak, Saya ingin berbicara dengan petugas layanan nasabah. terima kasih",minta_agen,formal,F0
+"kak, Tolong alihkan percakapan ini ke petugas. mohon dibantu",minta_agen,formal,F3
+Mohon sambungkan saya dengan customer service.?,minta_agen,formal,F1
+"permisi, Tolong alihkan percakapan ini ke petugas. mohon dibantu",minta_agen,formal,F3
+"permisi, Mohon sambungkan saya dengan customer service.?",minta_agen,formal,F1
+"selamat siang, Bisakah saya dilayani oleh staf manusia? mohon dibantu",minta_agen,formal,F2
+"kak, Bisakah saya dilayani oleh staf manusia?",minta_agen,formal,F2
+"min, Bisakah saya dilayani oleh staf manusia?",minta_agen,formal,F2
+"kak, Tolong alihkan percakapan ini ke petugas. ya",minta_agen,formal,F3
+Tolong alihkan percakapan ini ke petugas. tolong ya,minta_agen,formal,F3
+"kak, Tolong alihkan percakapan ini ke petugas.",minta_agen,formal,F3
+"halo, Mohon sambungkan saya dengan customer service.",minta_agen,formal,F1
+Tolong alihkan percakapan ini ke petugas. mohon dibantu,minta_agen,formal,F3
+Mohon sambungkan saya dengan customer service.,minta_agen,formal,F1
+"halo, Mohon sambungkan saya dengan customer service. mohon dibantu",minta_agen,formal,F1
+"min, Saya ingin berbicara dengan petugas layanan nasabah. terima kasih",minta_agen,formal,F0
+"permisi, Saya ingin berbicara dengan petugas layanan nasabah. terima kasih",minta_agen,formal,F0
+"selamat siang, Saya ingin berbicara dengan petugas layanan nasabah.?",minta_agen,formal,F0
+mau ngomong sm cs aja?,minta_agen,informal,I0
+mau ngomong sm cs aja tolong ya,minta_agen,informal,I0
+"permisi, admin manusia ada ga tolong ya",minta_agen,informal,I2
+"halo, admin manusia ada ga ya",minta_agen,informal,I2
+"halo, sambungin ke orang dong bukan bot mohon dibantu",minta_agen,informal,I1
+"halo, mau ngomong sm cs aja tolong ya",minta_agen,informal,I0
+"kak, cs nya mana, bot ga ngerti",minta_agen,informal,I3
+"kak, admin manusia ada ga mohon dibantu",minta_agen,informal,I2
+"selamat siang, cs nya mana, bot ga ngerti",minta_agen,informal,I3
+admin manusia ada ga ya,minta_agen,informal,I2
+"kak, admin manusia ada ga tolong ya",minta_agen,informal,I2
+"kak, cs nya mana, bot ga ngerti tolong ya",minta_agen,informal,I3
+"kak, cs nya mana, bot ga ngerti tolong ya",minta_agen,informal,I3
+"selamat siang, admin manusia ada ga ya",minta_agen,informal,I2
+mau ngomong sm cs aja ya,minta_agen,informal,I0
+"cs nya mana, bot ga ngerti?",minta_agen,informal,I3
+sambungin ke orang dong bukan bot?,minta_agen,informal,I1
+mau ngomong sm cs aja,minta_agen,informal,I0
+"permisi, admin manusia ada ga terima kasih",minta_agen,informal,I2
+"kak, cs nya mana, bot ga ngerti mohon dibantu",minta_agen,informal,I3
+"cs nya mana, bot ga ngerti mohon dibantu",minta_agen,informal,I3
+"kak, mau ngomong sm cs aja?",minta_agen,informal,I0
+"kak, cs nya mana, bot ga ngerti ya",minta_agen,informal,I3
+sambungin ke orang dong bukan bot,minta_agen,informal,I1
+mau ngomong sm cs aja,minta_agen,informal,I0
+"selamat siang, mau ngomong sm cs aja tolong ya",minta_agen,informal,I0
+"halo, mau ngomong sm cs aja",minta_agen,informal,I0
+"permisi, cs nya mana, bot ga ngerti ya",minta_agen,informal,I3
+"selamat siang, sambungin ke orang dong bukan bot",minta_agen,informal,I1
+"permisi, mau ngomong sm cs aja terima kasih",minta_agen,informal,I0
+"min, sambungin ke orang dong bukan bot?",minta_agen,informal,I1
+"cs nya mana, bot ga ngerti?",minta_agen,informal,I3
+"selamat siang, mau ngomong sm cs aja?",minta_agen,informal,I0
+"halo, mau ngomong sm cs aja?",minta_agen,informal,I0
+"permisi, sambungin ke orang dong bukan bot",minta_agen,informal,I1
+admin manusia ada ga ya,minta_agen,informal,I2
+"kak, sambungin ke orang dong bukan bot ya",minta_agen,informal,I1
+"kak, cs nya mana, bot ga ngerti ya",minta_agen,informal,I3
+sambungin ke orang dong bukan bot tolong ya,minta_agen,informal,I1
+"halo, cs nya mana, bot ga ngerti mohon dibantu",minta_agen,informal,I3
+mau ngomong sm cs aja,minta_agen,typo,I0
+Saya ingin berbicara dengan petugas layanna nasabha.,minta_agen,typo,F0
+Sya ingin berbicara dengan eptugas laynan ansabah.,minta_agen,typo,F0
+Mohon sambungkan saya dengan cusomer service.,minta_agen,typo,F1
+mau ngomong sm cs aja,minta_agen,typo,I0
+"cs nya ana, bot ga ngerti",minta_agen,typo,I3
+Tolong alihkan percakapan ini ke petugas.,minta_agen,typo,F3
+dmin manusia ada ga,minta_agen,typo,I2
+admin manusia ada ga,minta_agen,typo,I2
+Mhoon sambungan saya dnegan customer service.,minta_agen,typo,F1
+ohon sambungkan saya dengan customer service.,minta_agen,typo,F1
+Saya ingin berbicara dengan petugas layanan nasabah.,minta_agen,typo,F0
+smabungin ke rang dnog bukan bot,minta_agen,typo,I1
+Bisakah saya dilayani oleh staf manusia?,minta_agen,typo,F2
+Bisakah saya dilayani loeh stf manusia?,minta_agen,typo,F2
+Tolong alihkan percakapan ini ke petugas.,minta_agen,typo,F3
+admin manusia ada ga,minta_agen,typo,I2
+adin manusia ada ga,minta_agen,typo,I2
+mau gnomong sm cs aja,minta_agen,typo,I0
+mau ngomong sm cs aja,minta_agen,typo,I0

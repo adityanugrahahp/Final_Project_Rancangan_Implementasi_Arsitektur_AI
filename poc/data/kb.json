@@ -1,0 +1,74 @@
+[
+ {
+  "doc_id": "kartu_hilang",
+  "text": "Pemblokiran kartu hilang atau dicuri. Blokir kartu debit, kartu ATM, atau kartu kredit segera melalui menu Kartu > Blokir di aplikasi ND Mobile atau hubungi call center 24 jam 1500-ND. Penggantian kartu dilakukan di cabang dengan membawa KTP; biaya penggantian kartu debit Rp15.000."
+ },
+ {
+  "doc_id": "biaya_admin",
+  "text": "Biaya administrasi bulanan rekening. Tabungan ND Simpel: Rp0. Tabungan ND Plus: Rp10.000 per bulan, gratis jika saldo rata-rata di atas Rp5.000.000. Biaya admin dipotong otomatis setiap akhir bulan."
+ },
+ {
+  "doc_id": "buka_rekening",
+  "text": "Pembukaan rekening online. Rekening tabungan ND Simpel dan ND Plus dapat dibuka melalui aplikasi ND Mobile dengan e-KTP dan verifikasi wajah, tanpa ke cabang. Setoran awal minimal Rp50.000. Deposito ND dibuka melalui aplikasi atau cabang."
+ },
+ {
+  "doc_id": "lupa_pin",
+  "text": "Reset PIN lupa atau terblokir. PIN mobile banking atau internet banking dapat direset melalui menu Lupa PIN dengan verifikasi OTP ke nomor terdaftar. PIN kartu ATM yang terblokir setelah 3 kali salah dibuka di cabang atau ATM Bank ND menu Ganti PIN. Jangan pernah memberikan PIN atau OTP kepada siapa pun."
+ },
+ {
+  "doc_id": "limit_transfer",
+  "text": "Limit transfer harian. Limit default transfer melalui ND Mobile Rp50.000.000 per hari dan internet banking Rp100.000.000 per hari. Limit dapat dinaikkan melalui menu Pengaturan > Limit Transaksi dengan verifikasi wajah, maksimal Rp200.000.000."
+ },
+ {
+  "doc_id": "biaya_transfer",
+  "text": "Biaya transfer antarbank. Transfer BI-FAST Rp2.500 per transaksi, transfer online antarbank Rp6.500, sesama Bank ND gratis. Transfer RTGS Rp25.000 untuk nominal di atas Rp100.000.000."
+ },
+ {
+  "doc_id": "status_transfer",
+  "text": "Transfer gagal atau tertunda. Cek status di menu Riwayat Transaksi. Jika saldo terpotong tetapi transfer gagal, dana dikembalikan otomatis paling lambat 3 hari kerja. Jika belum kembali, ajukan pengaduan dengan menyertakan nomor referensi transaksi."
+ },
+ {
+  "doc_id": "kartu_tertelan",
+  "text": "Kartu tertelan mesin ATM. Segera blokir kartu melalui ND Mobile atau call center. Kartu yang tertelan tidak dapat diambil kembali; ajukan kartu pengganti di cabang terdekat dengan membawa KTP dan buku tabungan."
+ },
+ {
+  "doc_id": "promo",
+  "text": "Promo dan cashback. Promo berlaku sesuai periode yang tercantum di halaman Promo aplikasi ND Mobile. Cicilan 0% untuk kartu kredit berlaku di merchant rekanan dengan tenor 3-12 bulan. Syarat dan ketentuan setiap promo dapat berubah."
+ },
+ {
+  "doc_id": "jam_operasional",
+  "text": "Jam operasional. Kantor cabang buka Senin-Jumat 08.00-15.00, cabang tertentu buka Sabtu 08.00-12.00. Cabang tutup pada hari libur nasional. Call center 1500-ND dan asisten virtual tersedia 24 jam."
+ },
+ {
+  "doc_id": "aktivasi_mobile",
+  "text": "Aktivasi ND Mobile. Unduh aplikasi, pilih Daftar, masukkan nomor kartu debit dan PIN, lalu verifikasi OTP. Saat berganti ponsel, login ulang dan lakukan verifikasi wajah; akun di perangkat lama otomatis nonaktif. Jika OTP tidak masuk, pastikan nomor ponsel sesuai data bank."
+ },
+ {
+  "doc_id": "suku_bunga",
+  "text": "Suku bunga simpanan. Tabungan ND Simpel 0,5% per tahun, ND Plus hingga 2% per tahun, dihitung harian dan dibayarkan bulanan. Deposito ND tenor 1, 3, 6, dan 12 bulan dengan bunga 3,0%-4,25% per tahun. Suku bunga dapat berubah sewaktu-waktu."
+ },
+ {
+  "doc_id": "keluhan",
+  "text": "Pengaduan nasabah. Pengaduan dapat disampaikan melalui call center, cabang, atau formulir pengaduan di aplikasi. Bank menindaklanjuti pengaduan paling lambat 10 hari kerja. Nasabah dapat menyampaikan pengaduan ke OJK jika tidak puas dengan penyelesaian bank."
+ },
+ {
+  "doc_id": "indikasi_fraud",
+  "text": "Waspada penipuan. Bank ND tidak pernah meminta PIN, password, atau OTP. Jika terdapat transaksi mencurigakan atau tautan palsu yang mengatasnamakan Bank ND, segera blokir rekening melalui aplikasi dan hubungi call center 24 jam 1500-ND."
+ },
+ {
+  "doc_id": "minta_agen",
+  "text": "Layanan petugas. Nasabah dapat terhubung dengan petugas layanan nasabah melalui menu Chat dengan Petugas atau call center 1500-ND pada jam layanan."
+ },
+ {
+  "doc_id": "kpr",
+  "text": "Kredit Pemilikan Rumah. KPR ND tersedia dengan tenor hingga 20 tahun. Pengajuan dilakukan melalui cabang dengan dokumen penghasilan."
+ },
+ {
+  "doc_id": "valas",
+  "text": "Rekening valuta asing. Tabungan valas tersedia dalam USD, SGD, dan JPY dengan setoran awal setara USD 100."
+ },
+ {
+  "doc_id": "asuransi",
+  "text": "Produk bancassurance. Bank ND bekerja sama dengan perusahaan asuransi rekanan untuk produk perlindungan jiwa dan kesehatan."
+ }
+]

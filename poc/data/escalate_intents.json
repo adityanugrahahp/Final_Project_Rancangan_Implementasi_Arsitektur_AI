@@ -1,0 +1,17 @@
+{
+ "kartu_hilang": false,
+ "biaya_admin": false,
+ "buka_rekening": false,
+ "lupa_pin": false,
+ "limit_transfer": false,
+ "biaya_transfer": false,
+ "status_transfer": false,
+ "kartu_tertelan": false,
+ "promo": false,
+ "jam_operasional": false,
+ "aktivasi_mobile": false,
+ "suku_bunga": false,
+ "keluhan": true,
+ "indikasi_fraud": true,
+ "minta_agen": true
+}

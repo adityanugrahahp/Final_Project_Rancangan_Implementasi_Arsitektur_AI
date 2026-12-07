@@ -1,0 +1,382 @@
+{
+ "split": {
+  "train": 1105,
+  "test": 395,
+  "intents": 15
+ },
+ "models": [
+  {
+   "model": "Baseline (majority)",
+   "cv_macroF1": 0.0,
+   "cv_std": 0.0,
+   "test_acc": 0.0532,
+   "test_P": 0.0035,
+   "test_R": 0.0667,
+   "test_F1": 0.0067,
+   "ms_per_query": 0.008,
+   "fit_s": 0.011
+  },
+  {
+   "model": "Multinomial NB",
+   "cv_macroF1": 0.5918,
+   "cv_std": 0.1079,
+   "test_acc": 0.7924,
+   "test_P": 0.819,
+   "test_R": 0.7646,
+   "test_F1": 0.7453,
+   "ms_per_query": 0.0764,
+   "fit_s": 0.0673
+  },
+  {
+   "model": "Logistic Regression",
+   "cv_macroF1": 0.635,
+   "cv_std": 0.064,
+   "test_acc": 0.8127,
+   "test_P": 0.8069,
+   "test_R": 0.7889,
+   "test_F1": 0.7732,
+   "ms_per_query": 0.0539,
+   "fit_s": 0.286
+  },
+  {
+   "model": "Linear SVM",
+   "cv_macroF1": 0.6689,
+   "cv_std": 0.073,
+   "test_acc": 0.8152,
+   "test_P": 0.8059,
+   "test_R": 0.7934,
+   "test_F1": 0.7746,
+   "ms_per_query": 0.0611,
+   "fit_s": 0.1704
+  }
+ ],
+ "per_intent": [
+  {
+   "intent": "aktivasi_mobile",
+   "P": 1.0,
+   "R": 0.696,
+   "F1": 0.821,
+   "n": 23
+  },
+  {
+   "intent": "biaya_admin",
+   "P": 0.778,
+   "R": 1.0,
+   "F1": 0.875,
+   "n": 28
+  },
+  {
+   "intent": "biaya_transfer",
+   "P": 1.0,
+   "R": 1.0,
+   "F1": 1.0,
+   "n": 28
+  },
+  {
+   "intent": "buka_rekening",
+   "P": 1.0,
+   "R": 1.0,
+   "F1": 1.0,
+   "n": 28
+  },
+  {
+   "intent": "indikasi_fraud",
+   "P": 1.0,
+   "R": 0.429,
+   "F1": 0.6,
+   "n": 21
+  },
+  {
+   "intent": "jam_operasional",
+   "P": 0.966,
+   "R": 1.0,
+   "F1": 0.982,
+   "n": 28
+  },
+  {
+   "intent": "kartu_hilang",
+   "P": 0.429,
+   "R": 0.571,
+   "F1": 0.49,
+   "n": 21
+  },
+  {
+   "intent": "kartu_tertelan",
+   "P": 0.651,
+   "R": 0.966,
+   "F1": 0.778,
+   "n": 29
+  },
+  {
+   "intent": "keluhan",
+   "P": 1.0,
+   "R": 1.0,
+   "F1": 1.0,
+   "n": 30
+  },
+  {
+   "intent": "limit_transfer",
+   "P": 0.528,
+   "R": 1.0,
+   "F1": 0.691,
+   "n": 28
+  },
+  {
+   "intent": "lupa_pin",
+   "P": 0.848,
+   "R": 1.0,
+   "F1": 0.918,
+   "n": 28
+  },
+  {
+   "intent": "minta_agen",
+   "P": 0.967,
+   "R": 1.0,
+   "F1": 0.983,
+   "n": 29
+  },
+  {
+   "intent": "promo",
+   "P": 0.938,
+   "R": 0.536,
+   "F1": 0.682,
+   "n": 28
+  },
+  {
+   "intent": "status_transfer",
+   "P": 0.0,
+   "R": 0.0,
+   "F1": 0.0,
+   "n": 24
+  },
+  {
+   "intent": "suku_bunga",
+   "P": 1.0,
+   "R": 0.636,
+   "F1": 0.778,
+   "n": 22
+  }
+ ],
+ "escalation": [
+  {
+   "tau": 0.0,
+   "precision": 1.0,
+   "recall": 0.862,
+   "escalation_rate": 0.175
+  },
+  {
+   "tau": 0.3,
+   "precision": 0.816,
+   "recall": 1.0,
+   "escalation_rate": 0.248
+  },
+  {
+   "tau": 0.4,
+   "precision": 0.563,
+   "recall": 1.0,
+   "escalation_rate": 0.359
+  },
+  {
+   "tau": 0.5,
+   "precision": 0.428,
+   "recall": 1.0,
+   "escalation_rate": 0.473
+  }
+ ],
+ "fairness": [
+  {
+   "register": "formal",
+   "n": 166,
+   "accuracy": 0.837,
+   "macroF1": 0.765,
+   "esc_TPR": 1.0,
+   "esc_FPR": 0.061
+  },
+  {
+   "register": "informal",
+   "n": 156,
+   "accuracy": 0.827,
+   "macroF1": 0.723,
+   "esc_TPR": 1.0,
+   "esc_FPR": 0.017
+  },
+  {
+   "register": "typo",
+   "n": 73,
+   "accuracy": 0.726,
+   "macroF1": 0.708,
+   "esc_TPR": 1.0,
+   "esc_FPR": 0.129
+  }
+ ],
+ "fairness_gaps": {
+  "accuracy_gap_pp": 11.1,
+  "TPR_gap": 0.0,
+  "FPR_gap": 0.113
+ },
+ "ablation": [
+  {
+   "config": "LR word+char (full)",
+   "test_F1": 0.773,
+   "F1_informal": 0.723,
+   "F1_typo": 0.708
+  },
+  {
+   "config": "− char n-grams (word only)",
+   "test_F1": 0.69,
+   "F1_informal": 0.706,
+   "F1_typo": 0.577
+  },
+  {
+   "config": "− word n-grams (char only)",
+   "test_F1": 0.777,
+   "F1_informal": 0.701,
+   "F1_typo": 0.735
+  },
+  {
+   "config": "− informal & typo training data",
+   "test_F1": 0.652,
+   "F1_informal": 0.548,
+   "F1_typo": 0.491
+  }
+ ],
+ "top_features": {
+  "aktivasi_mobile": [
+   "aktivasi",
+   "mobile",
+   "banking",
+   "akun",
+   "hrs"
+  ],
+  "biaya_admin": [
+   "biaya",
+   "admin",
+   "bulanan",
+   "nd",
+   "biaya administrasi"
+  ],
+  "biaya_transfer": [
+   "transfer",
+   "lain",
+   "biaya transfer",
+   "bank",
+   "biaya"
+  ],
+  "buka_rekening": [
+   "membuka",
+   "nd",
+   "rekening",
+   "buka",
+   "online"
+  ],
+  "indikasi_fraud": [
+   "yg",
+   "bank nd",
+   "ada",
+   "aneh",
+   "bank"
+  ],
+  "jam_operasional": [
+   "cabang",
+   "jam",
+   "buka",
+   "cabang buka",
+   "jam brp"
+  ],
+  "kartu_hilang": [
+   "kartu",
+   "blokir",
+   "kartu atm",
+   "ilang",
+   "kartu kredit"
+  ],
+  "kartu_tertelan": [
+   "atm",
+   "kartu",
+   "tertelan",
+   "mesin atm",
+   "mesin"
+  ],
+  "keluhan": [
+   "kecewa",
+   "bgt",
+   "ojk",
+   "ke ojk",
+   "masalah"
+  ],
+  "limit_transfer": [
+   "limit",
+   "limit transfer",
+   "harian",
+   "banking",
+   "menaikkan"
+  ],
+  "lupa_pin": [
+   "pin",
+   "pin aplikasi",
+   "pin mobile",
+   "pin internet",
+   "lupa"
+  ],
+  "minta_agen": [
+   "manusia",
+   "dengan",
+   "ada ga",
+   "manusia ada",
+   "sm"
+  ],
+  "promo": [
+   "promo",
+   "ada promo",
+   "bulan ini",
+   "cashback bulan",
+   "cashback"
+  ],
+  "status_transfer": [
+   "nyangkut nih",
+   "transferan nyangkut",
+   "transferan",
+   "kepotong",
+   "gagal"
+  ],
+  "suku_bunga": [
+   "bunga",
+   "bunga tabungan",
+   "deposito",
+   "bunga deposito",
+   "brp"
+  ]
+ },
+ "retrieval": [
+  {
+   "method": "TF-IDF word",
+   "Recall@1": 0.522,
+   "Recall@3": 0.734,
+   "MRR": 0.652
+  },
+  {
+   "method": "BM25",
+   "Recall@1": 0.554,
+   "Recall@3": 0.749,
+   "MRR": 0.68
+  },
+  {
+   "method": "TF-IDF char",
+   "Recall@1": 0.58,
+   "Recall@3": 0.757,
+   "MRR": 0.689
+  },
+  {
+   "method": "Hybrid (BM25 + char)",
+   "Recall@1": 0.628,
+   "Recall@3": 0.749,
+   "MRR": 0.719
+  },
+  {
+   "method": "Hybrid + intent prior",
+   "Recall@1": 0.668,
+   "Recall@3": 0.904,
+   "MRR": 0.79
+  }
+ ]
+}
