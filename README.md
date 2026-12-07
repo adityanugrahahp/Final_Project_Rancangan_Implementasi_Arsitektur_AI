@@ -29,7 +29,6 @@ poc/data/       Data sintetis: intents.csv (1.500 utterance, 15 intent), kb.json
 tests/          Unit test + quality gate (dijalankan di CI)
 .github/        GitHub Actions: reproduksi eksperimen → test → build & smoke-test Docker
 Dockerfile      Image produksi-ringan (python:3.11-slim, non-root)
-render.yaml     Deploy staging gratis di Render
 ```
 
 ## Menjalankan secara lokal
@@ -71,10 +70,16 @@ cd .. && pytest -q      # 9 test termasuk quality gate
 | Fairness (gap accuracy antar-register) | pp | 11,1 (perlu mitigasi) |
 | Latency in-process (500 request) | p95 | ±2,6 ms (tanpa LLM) |
 
-## Deploy staging (gratis)
+## Deploy staging
 
-**Render:** New → Blueprint → pilih repo ini → `render.yaml` terdeteksi → Deploy. Setelah build, URL `https://<nama>.onrender.com/docs` siap.
-Alternatif: Hugging Face Spaces (SDK: Docker), Railway, atau VM kampus (`docker build -t bank-nd . && docker run -p 8000:8000 bank-nd`).
+Staging berjalan di **GitHub Codespaces** (gratis, tanpa kartu kredit):
+
+1. Code → Codespaces → Create codespace on main
+2. `pip install -r requirements.txt`
+3. `python3 -m uvicorn app.main:app --host 0.0.0.0 --port 8000`
+4. Tab **Ports** → port 8000 → Port Visibility: **Public** → buka `<forwarded-url>/docs`
+
+Image Docker (`Dockerfile`) dibangun dan diuji otomatis oleh GitHub Actions, sehingga siap dipindah ke platform kontainer mana pun (Railway, Hugging Face Spaces, VM kampus).
 
 ## Endpoint
 

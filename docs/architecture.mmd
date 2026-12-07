@@ -1,0 +1,55 @@
+flowchart TB
+    subgraph L1["① Channel & Experience Layer"]
+        U1[Mobile Banking App]:::ch
+        U2[WhatsApp Business API]:::ch
+        U3[Web Chat Widget]:::ch
+        AG[Agent Desktop<br/>Live Chat Console]:::ch
+    end
+
+    subgraph L2["② Orchestration & Application Layer"]
+        GW[API Gateway<br/>auth, rate-limit]
+        OR[Conversation Orchestrator<br/>FastAPI + LangGraph/LangChain]
+        GR[Guardrails<br/>PII masking, topic filter,<br/>jailbreak & toxicity check]
+        HO[Handoff Manager<br/>confidence & policy rules]
+    end
+
+    subgraph L3["③ AI / Model Layer"]
+        IC[Intent Classifier<br/>IndoBERT / embedding + LR]
+        RT[Hybrid Retriever<br/>BM25 + dense embeddings]
+        RR[Re-ranker<br/>cross-encoder]
+        LLM[LLM Generator<br/>API or open-weight]
+        EV[Answer Validator<br/>citation & faithfulness check]
+    end
+
+    subgraph L4["④ Data & Knowledge Layer"]
+        KB[(Knowledge Base<br/>FAQ, produk, biaya, SOP,<br/>ketentuan OJK - publik)]
+        VDB[(Vector DB<br/>Qdrant/Chroma)]
+        LOG[(Conversation Log<br/>pseudonymized)]
+        MOCK[[Mock CRM / Core Banking API<br/>status kartu, saldo dummy]]
+        DL[(Data Lake / Warehouse<br/>analytics & feedback)]
+    end
+
+    subgraph L5["⑤ Platform, MLOps & Governance Layer"]
+        CI[GitHub Actions CI/CD]
+        DK[Docker / staging VM / cloud free tier]
+        MON[Monitoring<br/>Prometheus + Grafana, LangSmith/Langfuse]
+        ML[Experiment tracking<br/>MLflow]
+        GOV[Model card, risk register,<br/>audit log, DPIA]
+    end
+
+    U1 & U2 & U3 --> GW --> OR
+    OR <--> GR
+    OR --> IC
+    IC -->|in-scope| RT --> RR --> LLM --> EV --> OR
+    IC -->|out-of-scope / keluhan| HO
+    EV -->|low confidence| HO
+    HO --> AG
+    RT <--> VDB
+    KB -->|ingest, chunk, embed| VDB
+    OR <-->|tool call terbatas, read-only| MOCK
+    OR --> LOG --> DL
+    DL -. feedback & golden set .-> ML
+    CI --> DK
+    MON -. observes .-> OR & LLM & RT
+    GOV -. governs .-> L3
+    classDef ch fill:#e8f1ff,stroke:#3b6fd8

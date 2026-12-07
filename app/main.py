@@ -72,7 +72,7 @@ def chat(body: ChatIn):
         return out("Maaf, permintaan tersebut tidak dapat saya proses.", reason="E7_injection", mode="blocked")
 
     intent, conf, probs = engine.classify(text)
-    warn = " Demi keamanan, jangan pernah membagikan PIN, OTP, atau nomor kartu Anda." if pii else ""
+    warn = "\n\nDemi keamanan, jangan pernah membagikan PIN, OTP, atau nomor kartu Anda." if pii else ""
 
     if has_risk_keyword(text) or engine.escalate.get(intent):   # E1/E2/E3
         reason = "E2_risk_keyword" if has_risk_keyword(text) else f"E_intent_{intent}"
