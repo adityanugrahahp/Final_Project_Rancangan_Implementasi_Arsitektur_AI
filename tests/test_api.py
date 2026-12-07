@@ -58,3 +58,8 @@ def test_quality_gate():
     assert lr["test_F1"] >= 0.75
     hyb = next(m for m in res["retrieval"] if m["method"] == "Hybrid + intent prior")
     assert hyb["Recall@3"] >= 0.90
+
+
+def test_chat_page_served():
+    r = c.get("/")
+    assert r.status_code == 200 and "Asisten Virtual Bank ND" in r.text

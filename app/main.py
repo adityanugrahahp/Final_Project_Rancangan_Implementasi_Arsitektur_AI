@@ -2,7 +2,9 @@
 import time
 import uuid
 from collections import Counter
+from pathlib import Path
 from fastapi import FastAPI
+from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 from .engine import Engine, TAU
@@ -34,6 +36,12 @@ class ChatOut(BaseModel):
     pii_masked: list[str]
     mode: str
     latency_ms: float
+
+
+@app.get("/", include_in_schema=False)
+def home():
+    """Customer-facing chat page."""
+    return FileResponse(Path(__file__).parent / "static" / "index.html")
 
 
 @app.get("/health")
